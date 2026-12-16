@@ -485,10 +485,10 @@ function renderStreak(theme, days, streaks, source, tx) {
     <text x="18" y="239" font-size="12">${tx(source.contributions.total)}</text>
     <text x="112" y="220" font-size="6" class="secondary">${tx('CURRENT')}</text>
     <text x="112" y="239" font-size="10">${tx(`${streaks.current} DAYS`)}</text>
-    <text x="112" y="252" font-size="5.5" class="secondary">${tx(currentDate)}</text>
+    <text x="112" y="252" font-size="4.5" class="secondary">${tx(currentDate)}</text>
     <text x="206" y="220" font-size="6" class="secondary">${tx('LONGEST')}</text>
     <text x="206" y="239" font-size="10">${tx(`${streaks.longest.count} DAYS`)}</text>
-    <text x="206" y="252" font-size="5" class="secondary">${tx(longestDate)}</text>
+    <text x="206" y="252" font-size="4.5" class="secondary">${tx(longestDate)}</text>
   `;
 }
 
@@ -611,33 +611,37 @@ function renderReadme() {
   const centeredParagraph = (cards) => `<p align="center">\n${cards.join('\n')}\n</p>`;
   const labeledCenteredParagraph = (label, cards) =>
     `<p align="center"><sub>${label}</sub><br>\n${cards.join('\n')}\n</p>`;
-  const stacked = (cards) => cards.join('<br>\n');
+  const stacked = (cards) => cards.join('<br><br>\n');
   const workstation = `
 ${picture('header', `${config.name} contribution visualization and profile identity`)}
 <table width="100%" cellpadding="0" cellspacing="0">
   <tbody>
     <tr>
-      <td width="50%" valign="top">
+      <td width="33.33%" valign="top">
         ${stacked([
     picture('profile', 'ASH profile, role, location, and current project'),
     `<a href="${escapeHtml(config.projects[0].url)}">${picture('music', 'Ashlovesmusic album-art player panel')}</a>`,
-    picture('languages', 'Programming languages by repository size'),
-    picture('streak', 'Recent contribution activity and streaks')
+    picture('languages', 'Programming languages by repository size')
   ])}
       </td>
-      <td width="50%" valign="top">
+      <td width="33.33%" valign="top">
         ${stacked([
     picture('about', 'Recent commits in a track-list layout'),
-    picture('stats', 'GitHub statistics monitor'),
+    picture('stats', 'GitHub statistics monitor')
+  ])}
+      </td>
+      <td width="33.34%" valign="top">
+        ${stacked([
+    picture('streak', 'Recent contribution activity and streaks'),
     picture('files', 'Project file manager and important links')
   ])}
       </td>
     </tr>
   </tbody>
 </table>
-<br>
+<br><br>
 ${picture('history', 'Git log history in an editor-style panel')}
-<br>
+<br><br>
 ${picture('stack', `Verified tools and technologies: ${config.stack.join(', ')}`)}`;
   const lowerSections = [
     picture('projects-heading', 'Workspace / selected projects'),
@@ -680,11 +684,13 @@ function renderPreview() {
             ${card(themeName, 'profile', 'ASH profile, role, location, and current project')}
             <a href="${escapeHtml(config.projects[0].url)}">${card(themeName, 'music', 'Ashlovesmusic album-art player panel')}</a>
             ${card(themeName, 'languages', 'Programming languages by repository size')}
-            ${card(themeName, 'streak', 'Recent contribution activity and streaks')}
           </div>
-          <div class="column right-column">
+          <div class="column center-column">
             ${card(themeName, 'about', 'Recent commits in a track-list layout')}
             ${card(themeName, 'stats', 'GitHub statistics monitor')}
+          </div>
+          <div class="column right-column">
+            ${card(themeName, 'streak', 'Recent contribution activity and streaks')}
             ${card(themeName, 'files', 'Project file manager and important links')}
           </div>
         </div>
@@ -708,7 +714,7 @@ function renderPreview() {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escapeHtml(brandName)} — profile cards preview</title>
   <style>
-    :root{color-scheme:light;background:#d9dce4;color:#1e0b0c;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--section-gap:8px}
+    :root{color-scheme:light;background:#d9dce4;color:#1e0b0c;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--section-gap:12px}
     *{box-sizing:border-box}
     body{min-height:100vh;margin:0;padding:16px 32px 32px;background:radial-gradient(ellipse at 12% 8%,rgba(255,238,222,.95),transparent 34%),radial-gradient(ellipse at 88% 16%,rgba(206,225,230,.9),transparent 36%),linear-gradient(145deg,#d5dce7,#e9d8d2 55%,#cbd9dc)}
     .desktop{max-width:1360px;margin:0 auto}
@@ -727,18 +733,19 @@ function renderPreview() {
     .dark .window-body{background:${config.colors.dark.background}}
     .light{color-scheme:light}
     .dark{color-scheme:dark}
-    .workstation{display:grid;grid-template-columns:1fr;gap:4px;align-items:start}
-    .monitor-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;align-items:start}
-    .column{display:grid;gap:4px;align-content:start;min-width:0}
-    .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:var(--section-gap) 0}
+    .workstation{display:grid;grid-template-columns:1fr;gap:12px;align-items:start}
+    .monitor-panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+    .column{display:grid;gap:12px;align-content:start;min-width:0}
+    .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:var(--section-gap) 0}
     .full{margin:var(--section-gap) 0}
+    .workstation .full{margin:0}
     picture,img{display:block;width:100%;height:auto}
     a{display:block}
     .buttons{display:grid;grid-template-columns:repeat(4,23%);justify-content:space-between;gap:0;margin:var(--section-gap) 0}
-    .section-label{margin:8px 0 2px;color:${config.colors.light.secondary};font:7px "SFMono-Regular",Consolas,monospace;letter-spacing:.1em;text-align:center}
+    .section-label{margin:12px 0 6px;color:${config.colors.light.secondary};font:7px "SFMono-Regular",Consolas,monospace;letter-spacing:.1em;text-align:center}
     .dark .section-label{color:${config.colors.dark.secondary}}
-    .link-buttons{grid-template-columns:repeat(3,23%);justify-content:center;column-gap:4%;row-gap:6px}
-    @media(max-width:700px){:root{--section-gap:6px}body{padding:12px}.desktop{width:100%}.preview{margin-bottom:16px}.window-body{padding:6px}.monitor-panels,.gallery{grid-template-columns:1fr;gap:6px}.buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}}
+    .link-buttons{grid-template-columns:repeat(3,23%);justify-content:center;column-gap:4%;row-gap:12px}
+    @media(max-width:700px){:root{--section-gap:10px}body{padding:12px}.desktop{width:100%}.preview{margin-bottom:16px}.window-body{padding:6px}.monitor-panels,.gallery{grid-template-columns:1fr;gap:10px}.buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
   </style>
 </head>
 <body>

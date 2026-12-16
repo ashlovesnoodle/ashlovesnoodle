@@ -8,33 +8,35 @@
 <table width="100%" cellpadding="0" cellspacing="0">
   <tbody>
     <tr>
-      <td width="50%" valign="top">
+      <td width="33.33%" valign="top">
         <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/profile-dark.svg">
   <img src="profile/cards/profile-light.svg" width="100%" alt="ASH profile, role, location, and current project">
-</picture><br>
+</picture><br><br>
 <a href="https://ashlovesmusic.vercel.app/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/music-dark.svg">
   <img src="profile/cards/music-light.svg" width="100%" alt="Ashlovesmusic album-art player panel">
-</picture></a><br>
+</picture></a><br><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
   <img src="profile/cards/languages-light.svg" width="100%" alt="Programming languages by repository size">
-</picture><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
-  <img src="profile/cards/streak-light.svg" width="100%" alt="Recent contribution activity and streaks">
 </picture>
       </td>
-      <td width="50%" valign="top">
+      <td width="33.33%" valign="top">
         <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
   <img src="profile/cards/about-light.svg" width="100%" alt="Recent commits in a track-list layout">
-</picture><br>
+</picture><br><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <img src="profile/cards/stats-light.svg" width="100%" alt="GitHub statistics monitor">
-</picture><br>
+</picture>
+      </td>
+      <td width="33.34%" valign="top">
+        <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+  <img src="profile/cards/streak-light.svg" width="100%" alt="Recent contribution activity and streaks">
+</picture><br><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/files-dark.svg">
   <img src="profile/cards/files-light.svg" width="100%" alt="Project file manager and important links">
@@ -43,12 +45,12 @@
     </tr>
   </tbody>
 </table>
-<br>
+<br><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/history-dark.svg">
   <img src="profile/cards/history-light.svg" width="100%" alt="Git log history in an editor-style panel">
 </picture>
-<br>
+<br><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
   <img src="profile/cards/stack-light.svg" width="100%" alt="Verified tools and technologies: Java, Python, JavaScript, Node.js, HTML, CSS, Git, GitHub, Framer, Vercel, Affinity, DaVinci Resolve">

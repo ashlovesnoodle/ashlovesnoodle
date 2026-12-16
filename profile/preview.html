@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ashlovesnoodle — profile cards preview</title>
   <style>
-    :root{color-scheme:light;background:#d9dce4;color:#1e0b0c;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--section-gap:8px}
+    :root{color-scheme:light;background:#d9dce4;color:#1e0b0c;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--section-gap:12px}
     *{box-sizing:border-box}
     body{min-height:100vh;margin:0;padding:16px 32px 32px;background:radial-gradient(ellipse at 12% 8%,rgba(255,238,222,.95),transparent 34%),radial-gradient(ellipse at 88% 16%,rgba(206,225,230,.9),transparent 36%),linear-gradient(145deg,#d5dce7,#e9d8d2 55%,#cbd9dc)}
     .desktop{max-width:1360px;margin:0 auto}
@@ -24,18 +24,19 @@
     .dark .window-body{background:#202938}
     .light{color-scheme:light}
     .dark{color-scheme:dark}
-    .workstation{display:grid;grid-template-columns:1fr;gap:4px;align-items:start}
-    .monitor-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;align-items:start}
-    .column{display:grid;gap:4px;align-content:start;min-width:0}
-    .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:var(--section-gap) 0}
+    .workstation{display:grid;grid-template-columns:1fr;gap:12px;align-items:start}
+    .monitor-panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+    .column{display:grid;gap:12px;align-content:start;min-width:0}
+    .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:var(--section-gap) 0}
     .full{margin:var(--section-gap) 0}
+    .workstation .full{margin:0}
     picture,img{display:block;width:100%;height:auto}
     a{display:block}
     .buttons{display:grid;grid-template-columns:repeat(4,23%);justify-content:space-between;gap:0;margin:var(--section-gap) 0}
-    .section-label{margin:8px 0 2px;color:#68788C;font:7px "SFMono-Regular",Consolas,monospace;letter-spacing:.1em;text-align:center}
+    .section-label{margin:12px 0 6px;color:#68788C;font:7px "SFMono-Regular",Consolas,monospace;letter-spacing:.1em;text-align:center}
     .dark .section-label{color:#8999AC}
-    .link-buttons{grid-template-columns:repeat(3,23%);justify-content:center;column-gap:4%;row-gap:6px}
-    @media(max-width:700px){:root{--section-gap:6px}body{padding:12px}.desktop{width:100%}.preview{margin-bottom:16px}.window-body{padding:6px}.monitor-panels,.gallery{grid-template-columns:1fr;gap:6px}.buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}}
+    .link-buttons{grid-template-columns:repeat(3,23%);justify-content:center;column-gap:4%;row-gap:12px}
+    @media(max-width:700px){:root{--section-gap:10px}body{padding:12px}.desktop{width:100%}.preview{margin-bottom:16px}.window-body{padding:6px}.monitor-panels,.gallery{grid-template-columns:1fr;gap:10px}.buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
   </style>
 </head>
 <body>
@@ -55,11 +56,13 @@
             <img src="cards/profile-light.svg" width="100%" alt="ASH profile, role, location, and current project">
             <a href="https://ashlovesmusic.vercel.app/"><img src="cards/music-light.svg" width="100%" alt="Ashlovesmusic album-art player panel"></a>
             <img src="cards/languages-light.svg" width="100%" alt="Programming languages by repository size">
-            <img src="cards/streak-light.svg" width="100%" alt="Recent contribution activity and streaks">
           </div>
-          <div class="column right-column">
+          <div class="column center-column">
             <img src="cards/about-light.svg" width="100%" alt="Recent commits in a track-list layout">
             <img src="cards/stats-light.svg" width="100%" alt="GitHub statistics monitor">
+          </div>
+          <div class="column right-column">
+            <img src="cards/streak-light.svg" width="100%" alt="Recent contribution activity and streaks">
             <img src="cards/files-light.svg" width="100%" alt="Project file manager and important links">
           </div>
         </div>
@@ -90,11 +93,13 @@
             <img src="cards/profile-dark.svg" width="100%" alt="ASH profile, role, location, and current project">
             <a href="https://ashlovesmusic.vercel.app/"><img src="cards/music-dark.svg" width="100%" alt="Ashlovesmusic album-art player panel"></a>
             <img src="cards/languages-dark.svg" width="100%" alt="Programming languages by repository size">
-            <img src="cards/streak-dark.svg" width="100%" alt="Recent contribution activity and streaks">
           </div>
-          <div class="column right-column">
+          <div class="column center-column">
             <img src="cards/about-dark.svg" width="100%" alt="Recent commits in a track-list layout">
             <img src="cards/stats-dark.svg" width="100%" alt="GitHub statistics monitor">
+          </div>
+          <div class="column right-column">
+            <img src="cards/streak-dark.svg" width="100%" alt="Recent contribution activity and streaks">
             <img src="cards/files-dark.svg" width="100%" alt="Project file manager and important links">
           </div>
         </div>
