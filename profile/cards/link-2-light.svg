@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="72" viewBox="0 0 280 72" role="img" aria-label="ASH link 2 card">
+  <title>ASH link 2 card</title>
+  <style>
+    @font-face{font-family:JetBrainsMono;src:url(data:font/woff2;base64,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) format('woff2');font-style:normal;font-weight:400}
+    text{font-family:JetBrainsMono,monospace;fill:#303B4B}
+    .secondary{fill:#68788C}
+    .px{opacity:0;animation:square-cycle 12s steps(1,end) infinite;animation-fill-mode:both}
+    .tile-motion{transform-box:fill-box;transform-origin:center;animation:flip-cycle 12s ease-in-out infinite}
+    .log-row{animation:row-cycle 12s steps(1,end) infinite;animation-fill-mode:both}
+    .drop{transform-box:fill-box;transform-origin:center;animation:drop-cycle 12s cubic-bezier(.2,.8,.2,1) infinite}
+    .branch{stroke-dasharray:0 1000;animation:draw-branch 12s ease-in-out infinite}
+    .sweep{animation:sweep-name 12s ease-in-out infinite}
+    .highlight{animation:highlight-cycle 12s steps(1,end) infinite}
+    @keyframes square-cycle{0%,7%{opacity:0}8%,78%{opacity:1}86%,100%{opacity:0}}
+    @keyframes flip-cycle{0%,5%{opacity:0;transform:rotateY(90deg)}9%,78%{opacity:1;transform:rotateY(0)}86%,100%{opacity:0;transform:rotateY(-90deg)}}
+    @keyframes row-cycle{0%,7%{opacity:0}8%,78%{opacity:1}86%,100%{opacity:0}}
+    @keyframes drop-cycle{0%,7%{opacity:0;transform:translateY(-42px)}11%,78%{opacity:1;transform:translateY(0)}86%,100%{opacity:0;transform:translateY(28px)}}
+    @keyframes draw-branch{0%,8%{stroke-dasharray:0 1000}28%,80%{stroke-dasharray:1000 0}90%,100%{stroke-dasharray:0 1000}}
+    @keyframes sweep-name{0%,22%{transform:translateX(-180px);opacity:0}25%{opacity:.5}42%{transform:translateX(300px);opacity:0}100%{transform:translateX(300px);opacity:0}}
+    @keyframes highlight-cycle{0%,8%{opacity:0}10%,80%{opacity:1}88%,100%{opacity:0}}
+    @media(prefers-reduced-motion:reduce){.px,.tile-motion,.log-row,.drop,.branch,.sweep,.highlight{animation:none!important;opacity:1!important;transform:none!important;stroke-dasharray:1000 0!important}}
+  </style>
+  <defs>
+    <pattern id="work-grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#AAB4C2" stroke-width=".5" stroke-opacity=".16"/></pattern>
+  </defs>
+  <rect width="280" height="72" fill="#E7EAF0"/>
+  <rect x="1" y="1" width="278" height="70" fill="#F0F2F5" stroke="#AAB4C2" stroke-width="1"/>
+  <rect x="2" y="2" width="276" height="18" fill="#E7EAF0"/>
+  <line x1="2" y1="20" x2="278" y2="20" stroke="#AAB4C2" stroke-width="1"/>
+  <rect x="8" y="8" width="4" height="4" fill="#64849E"/>
+  <rect x="16" y="8" width="4" height="4" fill="#AAB4C2"/>
+  <rect x="24" y="8" width="4" height="4" fill="#AAB4C2"/>
+  <text x="36" y="13" font-size="7" class="secondary">ASH link 2 card</text>
+  <rect x="269" y="7" width="4" height="4" fill="#64849E"/>
+
+    <rect x="1" y="1" width="278" height="70" fill="#F0F2F5" stroke="#AAB4C2" stroke-width="2"/>
+    <svg x="24" y="27" width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><path fill="#303B4B" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
+    <text x="64" y="49" font-size="13">Instagram</text>
+    <rect class="px" style="--i:0" x="257" y="12" width="8" height="8" fill="#8199B1"/>
+
+</svg>

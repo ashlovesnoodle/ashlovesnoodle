@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="72" viewBox="0 0 280 72" role="img" aria-label="ASH link 1 card">
+  <title>ASH link 1 card</title>
+  <style>
+    @font-face{font-family:JetBrainsMono;src:url(data:font/woff2;base64,d09GMgABAAAAAAVoABAAAAAACnQAAAUNAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVF4AgQwRCAqIHIZTCyYAATYCJANIBCAFhD4HIAwHG2sIIxGmkzMM2T8PbGOrQ18gZJAmedw9yxlg4CAjJMzUczDopsnOP6nx8L1d/7/2OX2nZrqf4IiMZHwxFCMwAiuHEMsB0P8A/vCHdLPQeq6inkKF4Ak0VDz4IZqKaPip7Y9qk9iqsr0j7z79T3p1aJpNK54J5zAi6QahUCmdS7VQ6xagEIRLa9b+3wMYsAd8QnujzSET94ejEtLeUKAZICmEmlBXF0ql0EwLIVDqppuYOXvhEnUF/C8IlMaZLu0s77Vn45F9WiCWLFrQS6lhSm8sjj37N+9RRyAUNdQTNUn084u0Im7VRLo+rcACOjzWGRNTSTQk4mHs/Ol4RS+H8j//eQQHxbBece8XftKA9DF6aQLsltBORj/p+PYdRwK/Zg6KlsIAHdRkIUUrIJBHpyjiVtILSOPFYh3xGkjILxuD/12FE+iilazUy2jTzLXYChttsdMe+xz6X9ZhM373RuZzr3jOkx71kAfd675cMncV8PgQ/6slaAP6oTUxjrgDndAOkIRlSJT1v4IhMH643mjWZUNTMkFWchTavGWHJBBRrQdmVIuqjUB72Ndhq6cXCK5SlauizGXauOF7vw9gvdVmf7h9E7QjZrj9H/i8S1HzbuWGB+sdr/F6sZ53KyMEml0nE3ecTtcBvQHV7j6VtPVEilqzcT5Wgbj4wHF2Q69uIwCNsiPrWbbZH5zy+nvY+99Y42XcYSMCtfUFVLajNOR8kDKg5YCijHLoXevFc7I1TA40TxX5VSL4USTSN8RioLhwEbghoMTNjVkkp4AVvJqNoJyLPl3Y5y3h6EBQZXDjEsd9GWy+iLAXeBcfn7zweDV29XnWhow8w3/1v/XSjAwz9Z/5CcS/4ND+B9r1pQvBwpt6ML4hEvJbZAqZUsKvqCIvOHq0JHUNNotqtdZq0jY5gOhhPSEWCQk+rxIjbzuzm5I6h1vEfIOLi5TcH7/V2zfmZ4tgSxE78YHzlv3+bO/SR7aotbWQXf4R+d3QOfVt7U6d5hi/5hbOJUvkMEw5qdJZh+3qBX1/9A+xiapXEt0yXseRSm551TsEC5c7uHUWcrt8vNnBlVsnmQAdLCBwXETJpTuklEKEE4J8GKCbZBAQvsg1bDlk3TysauhuliYkcJYOwo9hf1yCrLupsB2XUdLtUhmFC0gFsZ2YpkA09PVNx+jCc5ZmfQJ3DNz7ZvuZ4PPZ/Qd+Dv6arW4sLKaw72fptrI8bc5pmqkI9scXkO1KSmVn9BOwT/SjHicUhAUZLdL3J2YQhjbYpusZMufCVFLaIBQQFGFBIH1LcnOL66GF02uHaeVrud2ZWXRuLp2V2Q2SBmigpnXLfqT7WEoamhvhLYE0oXin2bbx61tO/LWe84/wyduP3EH2//jNn/4UKE8r8teoSSDQS7I12Q75PZsISaxNWmFVDmNgLcyFQTCN11JYDz1gDeyHVb8JvhNo47a6Z2uIw7KEyvVZFA288EePQjefoqSF11E20e2oMMw21KSLheyaIfpwBM10sBZvyChqqZnynVspsUSPDttHmqfsQ/1OHdPf2zfVwkzJJ+z9I5PtoyOjlTTTOz1kn9AyE5P9e5/K4VXxuNz71hybS07pjdYStchF8PJR7cBixejY/ISKiRxede7PUc+AqUNmf9dEnRhgnHf95DRN9I1OnDKWvOmfGhtlCzGst3/3c9OOKufoMAZoFFM3UBqYSPef4SEIJ/lM/H/Vk8VNAA==) format('woff2');font-style:normal;font-weight:400}
+    text{font-family:JetBrainsMono,monospace;fill:#D3DCE8}
+    .secondary{fill:#8999AC}
+    .px{opacity:0;animation:square-cycle 12s steps(1,end) infinite;animation-fill-mode:both}
+    .tile-motion{transform-box:fill-box;transform-origin:center;animation:flip-cycle 12s ease-in-out infinite}
+    .log-row{animation:row-cycle 12s steps(1,end) infinite;animation-fill-mode:both}
+    .drop{transform-box:fill-box;transform-origin:center;animation:drop-cycle 12s cubic-bezier(.2,.8,.2,1) infinite}
+    .branch{stroke-dasharray:0 1000;animation:draw-branch 12s ease-in-out infinite}
+    .sweep{animation:sweep-name 12s ease-in-out infinite}
+    .highlight{animation:highlight-cycle 12s steps(1,end) infinite}
+    @keyframes square-cycle{0%,7%{opacity:0}8%,78%{opacity:1}86%,100%{opacity:0}}
+    @keyframes flip-cycle{0%,5%{opacity:0;transform:rotateY(90deg)}9%,78%{opacity:1;transform:rotateY(0)}86%,100%{opacity:0;transform:rotateY(-90deg)}}
+    @keyframes row-cycle{0%,7%{opacity:0}8%,78%{opacity:1}86%,100%{opacity:0}}
+    @keyframes drop-cycle{0%,7%{opacity:0;transform:translateY(-42px)}11%,78%{opacity:1;transform:translateY(0)}86%,100%{opacity:0;transform:translateY(28px)}}
+    @keyframes draw-branch{0%,8%{stroke-dasharray:0 1000}28%,80%{stroke-dasharray:1000 0}90%,100%{stroke-dasharray:0 1000}}
+    @keyframes sweep-name{0%,22%{transform:translateX(-180px);opacity:0}25%{opacity:.5}42%{transform:translateX(300px);opacity:0}100%{transform:translateX(300px);opacity:0}}
+    @keyframes highlight-cycle{0%,8%{opacity:0}10%,80%{opacity:1}88%,100%{opacity:0}}
+    @media(prefers-reduced-motion:reduce){.px,.tile-motion,.log-row,.drop,.branch,.sweep,.highlight{animation:none!important;opacity:1!important;transform:none!important;stroke-dasharray:1000 0!important}}
+  </style>
+  <defs>
+    <pattern id="work-grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#647487" stroke-width=".5" stroke-opacity=".16"/></pattern>
+  </defs>
+  <rect width="280" height="72" fill="#202938"/>
+  <rect x="1" y="1" width="278" height="70" fill="#293647" stroke="#647487" stroke-width="1"/>
+  <rect x="2" y="2" width="276" height="18" fill="#202938"/>
+  <line x1="2" y1="20" x2="278" y2="20" stroke="#647487" stroke-width="1"/>
+  <rect x="8" y="8" width="4" height="4" fill="#91A9BF"/>
+  <rect x="16" y="8" width="4" height="4" fill="#647487"/>
+  <rect x="24" y="8" width="4" height="4" fill="#647487"/>
+  <text x="36" y="13" font-size="7" class="secondary">ASH link 1 card</text>
+  <rect x="269" y="7" width="4" height="4" fill="#91A9BF"/>
+
+    <rect x="1" y="1" width="278" height="70" fill="#293647" stroke="#647487" stroke-width="2"/>
+    <svg x="24" y="27" width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><path fill="#D3DCE8" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg>
+    <text x="64" y="49" font-size="13">X</text>
+    <rect class="px" style="--i:0" x="257" y="12" width="8" height="8" fill="#7C97B0"/>
+
+</svg>

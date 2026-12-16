@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ashlovesnoodle — profile cards preview</title>
+  <style>
+    :root{color-scheme:light;background:#d9dce4;color:#1e0b0c;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--section-gap:8px}
+    *{box-sizing:border-box}
+    body{min-height:100vh;margin:0;padding:16px 32px 32px;background:radial-gradient(ellipse at 12% 8%,rgba(255,238,222,.95),transparent 34%),radial-gradient(ellipse at 88% 16%,rgba(206,225,230,.9),transparent 36%),linear-gradient(145deg,#d5dce7,#e9d8d2 55%,#cbd9dc)}
+    .desktop{max-width:1360px;margin:0 auto}
+    .preview{max-width:1280px;margin:0 auto 32px;overflow:hidden;border:1px solid rgba(255,255,255,.65);border-radius:16px;box-shadow:0 18px 48px rgba(28,24,35,.18),0 2px 6px rgba(28,24,35,.1)}
+    .titlebar{position:relative;display:flex;align-items:center;justify-content:space-between;height:44px;padding:0 16px;border-bottom:1px solid rgba(100,82,82,.14);background:rgba(248,245,244,.9)}
+    .dark .titlebar{border-color:rgba(255,255,255,.08);background:rgba(37,26,28,.96)}
+    .traffic-lights{display:flex;gap:8px}
+    .traffic-lights span{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
+    .traffic-lights span:nth-child(1){background:#ff5f57}
+    .traffic-lights span:nth-child(2){background:#febc2e}
+    .traffic-lights span:nth-child(3){background:#28c840}
+    .window-title{position:absolute;left:50%;color:#766a6c;font-size:12px;font-weight:550;letter-spacing:.015em;transform:translateX(-50%)}
+    .dark .window-title{color:#b7a9a8}
+    .titlebar-spacer{width:44px}
+    .window-body{padding:8px;background:#E7EAF0}
+    .dark .window-body{background:#202938}
+    .light{color-scheme:light}
+    .dark{color-scheme:dark}
+    .workstation{display:grid;grid-template-columns:24.25fr 56.34fr 19.41fr;gap:4px;align-items:start}
+    .column{display:grid;gap:4px;align-content:start;min-width:0}
+    .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:var(--section-gap) 0}
+    .full{margin:var(--section-gap) 0}
+    picture,img{display:block;width:100%;height:auto}
+    a{display:block}
+    .buttons{display:grid;grid-template-columns:repeat(4,23%);justify-content:space-between;gap:0;margin:var(--section-gap) 0}
+    .section-label{margin:8px 0 2px;color:#68788C;font:7px "SFMono-Regular",Consolas,monospace;letter-spacing:.1em;text-align:center}
+    .dark .section-label{color:#8999AC}
+    .link-buttons{grid-template-columns:repeat(3,23%);justify-content:center;column-gap:4%;row-gap:6px}
+    @media(max-width:900px){:root{--section-gap:6px}body{padding:12px}.desktop{width:100%}.preview{margin-bottom:16px}.window-body{padding:6px}.workstation{grid-template-columns:1fr}.gallery{grid-template-columns:1fr;gap:6px}.buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}}
+  </style>
+</head>
+<body>
+  <main class="desktop">
+
+  <main class="preview light">
+    <div class="titlebar">
+      <div class="traffic-lights" aria-hidden="true"><span></span><span></span><span></span></div>
+      <span class="window-title">Ashlovesnoodle</span>
+      <span class="titlebar-spacer" aria-hidden="true"></span>
+    </div>
+    <div class="window-body">
+      <div class="workstation">
+        <div class="column left-column">
+          <img src="cards/profile-light.svg" width="100%" alt="ASH profile, role, location, and current project">
+          <a href="https://ashlovesmusic.vercel.app/"><img src="cards/music-light.svg" width="100%" alt="Ashlovesmusic album-art player panel"></a>
+          <img src="cards/about-light.svg" width="100%" alt="Recent commits in a track-list layout">
+        </div>
+        <div class="column center-column">
+          <img src="cards/header-light.svg" width="100%" alt="ASH contribution visualization and profile identity">
+          <img src="cards/history-light.svg" width="100%" alt="Git log history in an editor-style panel">
+          <img src="cards/stack-light.svg" width="100%" alt="Verified tools and technologies">
+        </div>
+        <div class="column right-column">
+          <img src="cards/stats-light.svg" width="100%" alt="GitHub statistics monitor">
+          <img src="cards/languages-light.svg" width="100%" alt="Programming languages by repository size">
+          <img src="cards/streak-light.svg" width="100%" alt="Recent contribution activity and streaks">
+          <img src="cards/files-light.svg" width="100%" alt="Project file manager and important links">
+        </div>
+      </div>
+      <div class="full"><img src="cards/projects-heading-light.svg" width="100%" alt="Projects"></div>
+      <div class="gallery"><a href="https://ashlovesmusic.vercel.app/"><img src="cards/project-1-light.svg" width="100%" alt="Ashlovesmusic: My very own music player!"></a><a href="https://github.com/ashlovesnoodle/ASHFALL"><img src="cards/project-2-light.svg" width="100%" alt="ASHFALL: A gaming project focused on building an interactive gaming experience and its digital identity."></a><a href="https://sad-tau-six.vercel.app/"><img src="cards/project-3-light.svg" width="100%" alt="A90sKid: An interactive 3D experience recreating the nostalgia of growing up in the 1990s and 2000s, featuring a retro desktop environment, classic applications, Minecraft, Minesweeper, an MP3 player and Polaroid-inspired elements. Won CodeDay Lucknow first overall and Best in Show."></a><a href="https://github.com/theshantanujoshi/AquaInSAR-CONRAD-Challenge"><img src="cards/project-4-light.svg" width="100%" alt="AquaInSAR-CONRAD-Challenge: An engineering and research project featuring a structured data contract, comparison protocol, Python validation, automated tests, QA reporting and documentation."></a></div>
+      <div class="section-label">REPOSITORY LINKS</div>
+      <div class="buttons repo-buttons"><a href="https://github.com/ashlovesnoodle/Window"><img src="cards/repo-1-light.svg" width="100%" alt="Ashlovesmusic GitHub repository"></a><a href="https://github.com/ashlovesnoodle/ASHFALL"><img src="cards/repo-2-light.svg" width="100%" alt="ASHFALL GitHub repository"></a><a href="https://github.com/ashlovesnoodle/Yay"><img src="cards/repo-3-light.svg" width="100%" alt="A90sKid GitHub repository"></a><a href="https://github.com/theshantanujoshi/AquaInSAR-CONRAD-Challenge"><img src="cards/repo-4-light.svg" width="100%" alt="AquaInSAR-CONRAD-Challenge GitHub repository"></a></div>
+      <div class="section-label">SOCIAL / CONTACT</div>
+      <div class="buttons link-buttons"><a href="https://x.com/ashlovesnoodle"><img src="cards/link-1-light.svg" width="100%" alt="X link"></a><a href="https://www.instagram.com/ashlovesnoodle/"><img src="cards/link-2-light.svg" width="100%" alt="Instagram link"></a><a href="https://github.com/ashlovesnoodle"><img src="cards/link-3-light.svg" width="100%" alt="GitHub link"></a><a href="https://linkedin.com/in/ashlovesnoodle/"><img src="cards/link-4-light.svg" width="100%" alt="LinkedIn link"></a><a href="https://ashlovesnoodle.us/"><img src="cards/link-5-light.svg" width="100%" alt="Website link"></a><a href="mailto:apsinghftp13@gmail.com"><img src="cards/link-6-light.svg" width="100%" alt="Email link"></a></div>
+      <div class="full"><img src="cards/footer-light.svg" width="100%" alt="Git push status"></div>
+    </div>
+  </main>
+
+  <main class="preview dark">
+    <div class="titlebar">
+      <div class="traffic-lights" aria-hidden="true"><span></span><span></span><span></span></div>
+      <span class="window-title">Ashlovesnoodle</span>
+      <span class="titlebar-spacer" aria-hidden="true"></span>
+    </div>
+    <div class="window-body">
+      <div class="workstation">
+        <div class="column left-column">
+          <img src="cards/profile-dark.svg" width="100%" alt="ASH profile, role, location, and current project">
+          <a href="https://ashlovesmusic.vercel.app/"><img src="cards/music-dark.svg" width="100%" alt="Ashlovesmusic album-art player panel"></a>
+          <img src="cards/about-dark.svg" width="100%" alt="Recent commits in a track-list layout">
+        </div>
+        <div class="column center-column">
+          <img src="cards/header-dark.svg" width="100%" alt="ASH contribution visualization and profile identity">
+          <img src="cards/history-dark.svg" width="100%" alt="Git log history in an editor-style panel">
+          <img src="cards/stack-dark.svg" width="100%" alt="Verified tools and technologies">
+        </div>
+        <div class="column right-column">
+          <img src="cards/stats-dark.svg" width="100%" alt="GitHub statistics monitor">
+          <img src="cards/languages-dark.svg" width="100%" alt="Programming languages by repository size">
+          <img src="cards/streak-dark.svg" width="100%" alt="Recent contribution activity and streaks">
+          <img src="cards/files-dark.svg" width="100%" alt="Project file manager and important links">
+        </div>
+      </div>
+      <div class="full"><img src="cards/projects-heading-dark.svg" width="100%" alt="Projects"></div>
+      <div class="gallery"><a href="https://ashlovesmusic.vercel.app/"><img src="cards/project-1-dark.svg" width="100%" alt="Ashlovesmusic: My very own music player!"></a><a href="https://github.com/ashlovesnoodle/ASHFALL"><img src="cards/project-2-dark.svg" width="100%" alt="ASHFALL: A gaming project focused on building an interactive gaming experience and its digital identity."></a><a href="https://sad-tau-six.vercel.app/"><img src="cards/project-3-dark.svg" width="100%" alt="A90sKid: An interactive 3D experience recreating the nostalgia of growing up in the 1990s and 2000s, featuring a retro desktop environment, classic applications, Minecraft, Minesweeper, an MP3 player and Polaroid-inspired elements. Won CodeDay Lucknow first overall and Best in Show."></a><a href="https://github.com/theshantanujoshi/AquaInSAR-CONRAD-Challenge"><img src="cards/project-4-dark.svg" width="100%" alt="AquaInSAR-CONRAD-Challenge: An engineering and research project featuring a structured data contract, comparison protocol, Python validation, automated tests, QA reporting and documentation."></a></div>
+      <div class="section-label">REPOSITORY LINKS</div>
+      <div class="buttons repo-buttons"><a href="https://github.com/ashlovesnoodle/Window"><img src="cards/repo-1-dark.svg" width="100%" alt="Ashlovesmusic GitHub repository"></a><a href="https://github.com/ashlovesnoodle/ASHFALL"><img src="cards/repo-2-dark.svg" width="100%" alt="ASHFALL GitHub repository"></a><a href="https://github.com/ashlovesnoodle/Yay"><img src="cards/repo-3-dark.svg" width="100%" alt="A90sKid GitHub repository"></a><a href="https://github.com/theshantanujoshi/AquaInSAR-CONRAD-Challenge"><img src="cards/repo-4-dark.svg" width="100%" alt="AquaInSAR-CONRAD-Challenge GitHub repository"></a></div>
+      <div class="section-label">SOCIAL / CONTACT</div>
+      <div class="buttons link-buttons"><a href="https://x.com/ashlovesnoodle"><img src="cards/link-1-dark.svg" width="100%" alt="X link"></a><a href="https://www.instagram.com/ashlovesnoodle/"><img src="cards/link-2-dark.svg" width="100%" alt="Instagram link"></a><a href="https://github.com/ashlovesnoodle"><img src="cards/link-3-dark.svg" width="100%" alt="GitHub link"></a><a href="https://linkedin.com/in/ashlovesnoodle/"><img src="cards/link-4-dark.svg" width="100%" alt="LinkedIn link"></a><a href="https://ashlovesnoodle.us/"><img src="cards/link-5-dark.svg" width="100%" alt="Website link"></a><a href="mailto:apsinghftp13@gmail.com"><img src="cards/link-6-dark.svg" width="100%" alt="Email link"></a></div>
+      <div class="full"><img src="cards/footer-dark.svg" width="100%" alt="Git push status"></div>
+    </div>
+  </main>
+  </main>
+</body>
+</html>

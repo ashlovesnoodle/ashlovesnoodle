@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="72" viewBox="0 0 280 72" role="img" aria-label="ASH link 6 card">
+  <title>ASH link 6 card</title>
+  <style>
+    @font-face{font-family:JetBrainsMono;src:url(data:font/woff2;base64,d09GMgABAAAAAAW0ABAAAAAACwQAAAVXAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGi4bHhxaBmA/U1RBVF4AgQQRCAqJKIdGCygAATYCJANMBCAFhD4HIAwHG+AIUZQu0lSyLw94Ml7jZQiBGGFI2wnhq63qJJYlfdpUq1754ghnhDvx/Md+tHPflxXMJG1iSNBMq3gjVGZLgRJUpptnptMg/R/a3L+F3auwcRgw59+AhVmINsMNCyv+6d8rThV9q8hT9j+AP2wL5/zP+K7dFAA4VIpYz5jEpnZCTWpqKRNN1flfWGbaoSC0KdgA/XHD/+de1X8zFtA/4TkAsw1zQi9jrU5Kv30LdVMLVILyWAukuAALNpYWjHrkNiL65COJ3HRYfLGCqYDSiV6MGhXjxsVUU8V0M0QwbikZ0UFXWR34a2EAgnF7UcScvupa5+iAFoM9VlOqin9npmqsl2sC2wf+iI0WMMr1SuDgtmjRAuioSTEN4HC/dS4AGgKgGFP4x46HDgB4baXh5s+/mySXEqWrQHT3yR1Q68X3sZLPDucrzCXBWuLbHu+oCPh3Ji269/brxfLViEr4LmhozpeKFoB6DnEzcjIO8hZKRCqycib9XyV1C1gonMSolfKQnIrU6uTGGzA8gAoWveR+WH/9ctoJx+yx3jqrrLaiKBwiAzMo5siuH8+diwD5hoXAXABK4nT5yoHEzZMpZDSgEQTTOhvFLMLcqFDQ52l54wVbrE/cvlV4ocVEKIHYjCG4AQ1jjCMG8/D6dWjJyOq02vqsOv+b3MAegYeQ11huvhSLz8a7fVLdCyo1iJxFDBRFi21kVfgj9i5X0BWE74ysXuzSxIPcsLWZTLhVxqGY6hacHNGYWDc0POfgjvsDtpDQTStxPG6b4YSw5P463RlHQ0CDmCv4jMgQS+zI0WMU0bor0H0z5uDk8OYn7vNBD187crL4UzSffoBdRhZyYqXn6Il7U8fvNSNnHlUrkCGHsaf/IzYymfv/+cf9a73S58nVyZLSGmj9xeDvceY+U/W+CpCxom4EawphsBKb3eaahaVnkse7FCWxVb3FlpyG9iyyY6QH6DN5RIEln8DQDIS8xCqLYiv7SwqwJrcJfgc0snRZOdtYvxXLvoibyGSK8XeN1Da293fWTdN82OeJFmeei6i2oRWbM0xpmS9hxxjVZcptI5dRua1dJqp9hBM3MjoCxy1Oyrrc6rRbcMKsZcSNIxwEjdW4+9vWtLP9tY7qYmt0tGj2auY+w0dG26qL9OW4zWldZnV1cTNpJ5YRjxbqj5yb8xrpzSeg/RezvGfVc89hn2NKftXP5y8TOwv1Rify6Ygom6ZBtasGqPWVVOSdTJ/UTJPduiHVmKlPzcHLibW16zQXZEkvNeuL1mlfymT7h4eEc+sZPkpHlructZ0cPcx4LZ/zcMJOtIGwnuZjZERTGVPW2N3XqmYSSKsj30w4iTZIH3N5/RvzLkzBPz2Y+3IpmkbKUwoaMYRzucx8d76rkiivM8jOEdkvQtoddbVcUaNW1yjk1SBeDwHozZ4B27qH46C2SALM+wS1X3pvvziqPazgl79E8hZ+f9o44+K/rn7/bzY1tOQ5egXCD5BoxJFduQSIFINzigamaEBDuNGKIpCu6tEOBSi0QIDjLQH+COZYaNR9/T6XaxSmmNRIGwA89w/UsdRDdZnunboxYZG6tVW3urNYmaq3mcZMBKaaX5CuQaAOg6nGX3I4BOIIQb9OA4qN6tSHx2rE4Xl4jSrBGUUZ1ok3YEQ5wQBBhhocjzF9Og1rwBk2gue9lgoqE8rEpF9Q+U5UUzWWl0UJimX36bO57zjZTjBoyvAdw2fNZNUtlToM3DzOvF6VYYIeHFZ3PdKYUV6CYalM8ppkrT9oRD4EwoPnkgzXJRP77gshOywWue94CokiuCEoEPzH+f+kcwEAAAA=) format('woff2');font-style:normal;font-weight:400}
+    text{font-family:JetBrainsMono,monospace;fill:#303B4B}
+    .secondary{fill:#68788C}
+    .px{opacity:0;animation:square-cycle 12s steps(1,end) infinite;animation-fill-mode:both}
+    .tile-motion{transform-box:fill-box;transform-origin:center;animation:flip-cycle 12s ease-in-out infinite}
+    .log-row{animation:row-cycle 12s steps(1,end) infinite;animation-fill-mode:both}
+    .drop{transform-box:fill-box;transform-origin:center;animation:drop-cycle 12s cubic-bezier(.2,.8,.2,1) infinite}
+    .branch{stroke-dasharray:0 1000;animation:draw-branch 12s ease-in-out infinite}
+    .sweep{animation:sweep-name 12s ease-in-out infinite}
+    .highlight{animation:highlight-cycle 12s steps(1,end) infinite}
+    @keyframes square-cycle{0%,7%{opacity:0}8%,78%{opacity:1}86%,100%{opacity:0}}
+    @keyframes flip-cycle{0%,5%{opacity:0;transform:rotateY(90deg)}9%,78%{opacity:1;transform:rotateY(0)}86%,100%{opacity:0;transform:rotateY(-90deg)}}
+    @keyframes row-cycle{0%,7%{opacity:0}8%,78%{opacity:1}86%,100%{opacity:0}}
+    @keyframes drop-cycle{0%,7%{opacity:0;transform:translateY(-42px)}11%,78%{opacity:1;transform:translateY(0)}86%,100%{opacity:0;transform:translateY(28px)}}
+    @keyframes draw-branch{0%,8%{stroke-dasharray:0 1000}28%,80%{stroke-dasharray:1000 0}90%,100%{stroke-dasharray:0 1000}}
+    @keyframes sweep-name{0%,22%{transform:translateX(-180px);opacity:0}25%{opacity:.5}42%{transform:translateX(300px);opacity:0}100%{transform:translateX(300px);opacity:0}}
+    @keyframes highlight-cycle{0%,8%{opacity:0}10%,80%{opacity:1}88%,100%{opacity:0}}
+    @media(prefers-reduced-motion:reduce){.px,.tile-motion,.log-row,.drop,.branch,.sweep,.highlight{animation:none!important;opacity:1!important;transform:none!important;stroke-dasharray:1000 0!important}}
+  </style>
+  <defs>
+    <pattern id="work-grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#AAB4C2" stroke-width=".5" stroke-opacity=".16"/></pattern>
+  </defs>
+  <rect width="280" height="72" fill="#E7EAF0"/>
+  <rect x="1" y="1" width="278" height="70" fill="#F0F2F5" stroke="#AAB4C2" stroke-width="1"/>
+  <rect x="2" y="2" width="276" height="18" fill="#E7EAF0"/>
+  <line x1="2" y1="20" x2="278" y2="20" stroke="#AAB4C2" stroke-width="1"/>
+  <rect x="8" y="8" width="4" height="4" fill="#64849E"/>
+  <rect x="16" y="8" width="4" height="4" fill="#AAB4C2"/>
+  <rect x="24" y="8" width="4" height="4" fill="#AAB4C2"/>
+  <text x="36" y="13" font-size="7" class="secondary">ASH link 6 card</text>
+  <rect x="269" y="7" width="4" height="4" fill="#64849E"/>
+
+    <rect x="1" y="1" width="278" height="70" fill="#F0F2F5" stroke="#AAB4C2" stroke-width="2"/>
+    <svg x="24" y="27" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#303B4B" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M2 5h20v14H2zM2 6l10 8 10-8"/></svg>
+    <text x="64" y="49" font-size="13">Email</text>
+    <rect class="px" style="--i:0" x="257" y="12" width="8" height="8" fill="#8199B1"/>
+
+</svg>

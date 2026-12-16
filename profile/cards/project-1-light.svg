@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="179" viewBox="0 0 630 179" role="img" aria-label="ASH project 1 card">
+  <title>ASH project 1 card</title>
+  <style>
+    @font-face{font-family:JetBrainsMono;src:url(data:font/woff2;base64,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) format('woff2');font-style:normal;font-weight:400}
+    text{font-family:JetBrainsMono,monospace;fill:#303B4B}
+    .secondary{fill:#68788C}
+    .px{opacity:0;animation:square-cycle 12s steps(1,end) infinite;animation-fill-mode:both}
+    .tile-motion{transform-box:fill-box;transform-origin:center;animation:flip-cycle 12s ease-in-out infinite}
+    .log-row{animation:row-cycle 12s steps(1,end) infinite;animation-fill-mode:both}
+    .drop{transform-box:fill-box;transform-origin:center;animation:drop-cycle 12s cubic-bezier(.2,.8,.2,1) infinite}
+    .branch{stroke-dasharray:0 1000;animation:draw-branch 12s ease-in-out infinite}
+    .sweep{animation:sweep-name 12s ease-in-out infinite}
+    .highlight{animation:highlight-cycle 12s steps(1,end) infinite}
+    @keyframes square-cycle{0%,7%{opacity:0}8%,78%{opacity:1}86%,100%{opacity:0}}
+    @keyframes flip-cycle{0%,5%{opacity:0;transform:rotateY(90deg)}9%,78%{opacity:1;transform:rotateY(0)}86%,100%{opacity:0;transform:rotateY(-90deg)}}
+    @keyframes row-cycle{0%,7%{opacity:0}8%,78%{opacity:1}86%,100%{opacity:0}}
+    @keyframes drop-cycle{0%,7%{opacity:0;transform:translateY(-42px)}11%,78%{opacity:1;transform:translateY(0)}86%,100%{opacity:0;transform:translateY(28px)}}
+    @keyframes draw-branch{0%,8%{stroke-dasharray:0 1000}28%,80%{stroke-dasharray:1000 0}90%,100%{stroke-dasharray:0 1000}}
+    @keyframes sweep-name{0%,22%{transform:translateX(-180px);opacity:0}25%{opacity:.5}42%{transform:translateX(300px);opacity:0}100%{transform:translateX(300px);opacity:0}}
+    @keyframes highlight-cycle{0%,8%{opacity:0}10%,80%{opacity:1}88%,100%{opacity:0}}
+    @media(prefers-reduced-motion:reduce){.px,.tile-motion,.log-row,.drop,.branch,.sweep,.highlight{animation:none!important;opacity:1!important;transform:none!important;stroke-dasharray:1000 0!important}}
+  </style>
+  <defs>
+    <pattern id="work-grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#AAB4C2" stroke-width=".5" stroke-opacity=".16"/></pattern>
+  </defs>
+  <rect width="630" height="179" fill="#E7EAF0"/>
+  <rect x="1" y="1" width="628" height="177" fill="#F0F2F5" stroke="#AAB4C2" stroke-width="1"/>
+  <rect x="2" y="2" width="626" height="18" fill="#E7EAF0"/>
+  <line x1="2" y1="20" x2="628" y2="20" stroke="#AAB4C2" stroke-width="1"/>
+  <rect x="8" y="8" width="4" height="4" fill="#64849E"/>
+  <rect x="16" y="8" width="4" height="4" fill="#AAB4C2"/>
+  <rect x="24" y="8" width="4" height="4" fill="#AAB4C2"/>
+  <text x="36" y="13" font-size="7" class="secondary">ASH project 1 card</text>
+  <rect x="619" y="7" width="4" height="4" fill="#64849E"/>
+
+    <rect class="px" style="--i:0" x="30" y="32" width="8" height="8" fill="#BCC8D6"/>
+    <text x="30" y="59" font-size="17">Ashlovesmusic</text>
+    <rect x="30" y="76" width="10" height="10" fill="#BCC8D6"/>
+    <text x="48" y="85" font-size="10" class="secondary">HTML</text>
+    <line x1="30" y1="99" x2="598" y2="99" stroke="#AAB4C2" stroke-width="1.5"/>
+    <text x="30" y="123" font-size="10.5">My very own music player!</text>
+
+      <rect x="30" y="149" width="109" height="20" fill="none" stroke="#AAB4C2" stroke-width="1.5"/>
+      <text x="39" y="163" font-size="9" class="secondary">Music Archive</text>
+
+      <rect x="204" y="149" width="123" height="20" fill="none" stroke="#AAB4C2" stroke-width="1.5"/>
+      <text x="213" y="163" font-size="9" class="secondary">Web Development</text>
+
+      <rect x="378" y="149" width="116" height="20" fill="none" stroke="#AAB4C2" stroke-width="1.5"/>
+      <text x="387" y="163" font-size="9" class="secondary">Retro Internet</text>
+
+
+</svg>

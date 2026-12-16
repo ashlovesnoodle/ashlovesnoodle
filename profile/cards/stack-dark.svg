@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-label="ASH stack card">
+  <title>ASH stack card</title>
+  <style>
+    @font-face{font-family:JetBrainsMono;src:url(data:font/woff2;base64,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) format('woff2');font-style:normal;font-weight:400}
+    text{font-family:JetBrainsMono,monospace;fill:#D3DCE8}
+    .secondary{fill:#8999AC}
+    .px{opacity:0;animation:square-cycle 12s steps(1,end) infinite;animation-fill-mode:both}
+    .tile-motion{transform-box:fill-box;transform-origin:center;animation:flip-cycle 12s ease-in-out infinite}
+    .log-row{animation:row-cycle 12s steps(1,end) infinite;animation-fill-mode:both}
+    .drop{transform-box:fill-box;transform-origin:center;animation:drop-cycle 12s cubic-bezier(.2,.8,.2,1) infinite}
+    .branch{stroke-dasharray:0 1000;animation:draw-branch 12s ease-in-out infinite}
+    .sweep{animation:sweep-name 12s ease-in-out infinite}
+    .highlight{animation:highlight-cycle 12s steps(1,end) infinite}
+    @keyframes square-cycle{0%,7%{opacity:0}8%,78%{opacity:1}86%,100%{opacity:0}}
+    @keyframes flip-cycle{0%,5%{opacity:0;transform:rotateY(90deg)}9%,78%{opacity:1;transform:rotateY(0)}86%,100%{opacity:0;transform:rotateY(-90deg)}}
+    @keyframes row-cycle{0%,7%{opacity:0}8%,78%{opacity:1}86%,100%{opacity:0}}
+    @keyframes drop-cycle{0%,7%{opacity:0;transform:translateY(-42px)}11%,78%{opacity:1;transform:translateY(0)}86%,100%{opacity:0;transform:translateY(28px)}}
+    @keyframes draw-branch{0%,8%{stroke-dasharray:0 1000}28%,80%{stroke-dasharray:1000 0}90%,100%{stroke-dasharray:0 1000}}
+    @keyframes sweep-name{0%,22%{transform:translateX(-180px);opacity:0}25%{opacity:.5}42%{transform:translateX(300px);opacity:0}100%{transform:translateX(300px);opacity:0}}
+    @keyframes highlight-cycle{0%,8%{opacity:0}10%,80%{opacity:1}88%,100%{opacity:0}}
+    @media(prefers-reduced-motion:reduce){.px,.tile-motion,.log-row,.drop,.branch,.sweep,.highlight{animation:none!important;opacity:1!important;transform:none!important;stroke-dasharray:1000 0!important}}
+  </style>
+  <defs>
+    <pattern id="work-grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#647487" stroke-width=".5" stroke-opacity=".16"/></pattern>
+  </defs>
+  <rect width="640" height="160" fill="#202938"/>
+  <rect x="1" y="1" width="638" height="158" fill="#293647" stroke="#647487" stroke-width="1"/>
+  <rect x="2" y="2" width="636" height="18" fill="#202938"/>
+  <line x1="2" y1="20" x2="638" y2="20" stroke="#647487" stroke-width="1"/>
+  <rect x="8" y="8" width="4" height="4" fill="#91A9BF"/>
+  <rect x="16" y="8" width="4" height="4" fill="#647487"/>
+  <rect x="24" y="8" width="4" height="4" fill="#647487"/>
+  <text x="36" y="13" font-size="7" class="secondary">ASH stack card</text>
+  <rect x="629" y="7" width="4" height="4" fill="#91A9BF"/>
+
+    <text x="12" y="38" font-size="8" class="secondary">TOOLS / VERIFIED STACK</text>
+
+      <g class="tile-motion" style="animation-delay:0ms">
+        <rect x="12" y="43" width="70" height="50" fill="#202938" stroke="#647487" stroke-width="1"/>
+        <svg x="39" y="48" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D3DCE8" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"/></svg>
+        <text x="47" y="85" text-anchor="middle" font-size="6.5">Java</text>
+        <rect class="px" style="animation-delay:0ms" x="17" y="48" width="4" height="4" fill="#91A9BF"/>
+      </g>
+
+      <g class="tile-motion" style="animation-delay:115ms">
+        <rect x="89" y="43" width="70" height="50" fill="#202938" stroke="#647487" stroke-width="1"/>
+        <svg x="116" y="48" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#D3DCE8" d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></svg>
+        <text x="124" y="85" text-anchor="middle" font-size="6.5">Python</text>
+        <rect class="px" style="animation-delay:3ms" x="94" y="48" width="4" height="4" fill="#91A9BF"/>
+      </g>
+
+      <g class="tile-motion" style="animation-delay:230ms">
+        <rect x="166" y="43" width="70" height="50" fill="#202938" stroke="#647487" stroke-width="1"/>
+        <svg x="193" y="48" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#D3DCE8" d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+        <text x="201" y="85" text-anchor="middle" font-size="6.5">JavaScript</text>
+        <rect class="px" style="animation-delay:6ms" x="171" y="48" width="4" height="4" fill="#91A9BF"/>
+      </g>
+
+      <g class="tile-motion" style="animation-delay:345ms">
+        <rect x="243" y="43" width="70" height="50" fill="#202938" stroke="#647487" stroke-width="1"/>
+        <svg x="270" y="48" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#D3DCE8" d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z"/></svg>
+        <text x="278" y="85" text-anchor="middle" font-size="6.5">Node.js</text>
+        <rect class="px" style="animation-delay:9ms" x="248" y="48" width="4" height="4" fill="#91A9BF"/>
+      </g>
+
+      <g class="tile-motion" style="animation-delay:460ms">
+        <rect x="320" y="43" width="70" height="50" fill="#202938" stroke="#647487" stroke-width="1"/>
+        <svg x="347" y="48" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#D3DCE8" d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg>
+        <text x="355" y="85" text-anchor="middle" font-size="6.5">HTML</text>
+        <rect class="px" style="animation-delay:12ms" x="325" y="48" width="4" height="4" fill="#91A9BF"/>
+      </g>
+
+      <g class="tile-motion" style="animation-delay:575ms">
+        <rect x="397" y="43" width="70" height="50" fill="#202938" stroke="#647487" stroke-width="1"/>
+        <svg x="424" y="48" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#D3DCE8" d="M0 0v20.16A3.84 3.84 0 0 0 3.84 24h16.32A3.84 3.84 0 0 0 24 20.16V3.84A3.84 3.84 0 0 0 20.16 0Zm14.256 13.08c1.56 0 2.28 1.08 2.304 2.64h-1.608c.024-.288-.048-.6-.144-.84-.096-.192-.288-.264-.552-.264-.456 0-.696.264-.696.84-.024.576.288.888.768 1.08.72.288 1.608.744 1.92 1.296q.432.648.432 1.656c0 1.608-.912 2.592-2.496 2.592-1.656 0-2.4-1.032-2.424-2.688h1.68c0 .792.264 1.176.792 1.176.264 0 .456-.072.552-.24.192-.312.24-1.176-.048-1.512-.312-.408-.912-.6-1.32-.816q-.828-.396-1.224-.936c-.24-.36-.36-.888-.36-1.536 0-1.44.936-2.472 2.424-2.448m5.4 0c1.584 0 2.304 1.08 2.328 2.64h-1.608c0-.288-.048-.6-.168-.84-.096-.192-.264-.264-.528-.264-.48 0-.72.264-.72.84s.288.888.792 1.08c.696.288 1.608.744 1.92 1.296.264.432.408.984.408 1.656.024 1.608-.888 2.592-2.472 2.592-1.68 0-2.424-1.056-2.448-2.688h1.68c0 .744.264 1.176.792 1.176.264 0 .456-.072.552-.24.216-.312.264-1.176-.048-1.512-.288-.408-.888-.6-1.32-.816-.552-.264-.96-.576-1.2-.936s-.36-.888-.36-1.536c-.024-1.44.912-2.472 2.4-2.448m-11.031.018c.711-.006 1.419.198 1.839.63.432.432.672 1.128.648 1.992H9.336c.024-.456-.096-.792-.432-.96-.312-.144-.768-.048-.888.24-.12.264-.192.576-.168.864v3.504c0 .744.264 1.128.768 1.128a.65.65 0 0 0 .552-.264c.168-.24.192-.552.168-.84h1.776c.096 1.632-.984 2.712-2.568 2.688-1.536 0-2.496-.864-2.472-2.472v-4.032c0-.816.24-1.44.696-1.848.432-.408 1.146-.624 1.857-.63"/></svg>
+        <text x="432" y="85" text-anchor="middle" font-size="6.5">CSS</text>
+        <rect class="px" style="animation-delay:15ms" x="402" y="48" width="4" height="4" fill="#91A9BF"/>
+      </g>
+
+      <g class="tile-motion" style="animation-delay:690ms">
+        <rect x="474" y="43" width="70" height="50" fill="#202938" stroke="#647487" stroke-width="1"/>
+        <svg x="501" y="48" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#D3DCE8" d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z"/></svg>
+        <text x="509" y="85" text-anchor="middle" font-size="6.5">Git</text>
+        <rect class="px" style="animation-delay:18ms" x="479" y="48" width="4" height="4" fill="#91A9BF"/>
+      </g>
+
+      <g class="tile-motion" style="animation-delay:805ms">
+        <rect x="551" y="43" width="70" height="50" fill="#202938" stroke="#647487" stroke-width="1"/>
+        <svg x="578" y="48" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#D3DCE8" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        <text x="586" y="85" text-anchor="middle" font-size="6.5">GitHub</text>
+        <rect class="px" style="animation-delay:21ms" x="556" y="48" width="4" height="4" fill="#91A9BF"/>
+      </g>
+
+      <g class="tile-motion" style="animation-delay:920ms">
+        <rect x="12" y="99" width="70" height="50" fill="#202938" stroke="#647487" stroke-width="1"/>
+        <svg x="39" y="104" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#D3DCE8" d="M4 0h16v8h-8zM4 8h8l8 8H4zM4 16h8v8z"/></svg>
+        <text x="47" y="141" text-anchor="middle" font-size="6.5">Framer</text>
+        <rect class="px" style="animation-delay:24ms" x="17" y="104" width="4" height="4" fill="#91A9BF"/>
+      </g>
+
+      <g class="tile-motion" style="animation-delay:1035ms">
+        <rect x="89" y="99" width="70" height="50" fill="#202938" stroke="#647487" stroke-width="1"/>
+        <svg x="116" y="104" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#D3DCE8" d="m12 1.608 12 20.784H0Z"/></svg>
+        <text x="124" y="141" text-anchor="middle" font-size="6.5">Vercel</text>
+        <rect class="px" style="animation-delay:27ms" x="94" y="104" width="4" height="4" fill="#91A9BF"/>
+      </g>
+
+      <g class="tile-motion" style="animation-delay:1150ms">
+        <rect x="166" y="99" width="70" height="50" fill="#202938" stroke="#647487" stroke-width="1"/>
+        <svg x="193" y="104" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#D3DCE8" d="M24 2.344v19.312A2.345 2.345 0 0 1 21.656 24H2.344A2.345 2.345 0 0 1 0 21.656V2.344A2.345 2.345 0 0 1 2.344 0h19.312A2.345 2.345 0 0 1 24 2.344M1.758 21.305c0 .517.42.937.938.937h8.226l-4.299-7.445l7.528-13.039h-3.482L1.758 17.192zm11.418-6.866l-2.712-4.698l-1.761 3.051a1.098 1.098 0 0 0 .952 1.647zm9.066 6.873v-6.075H7.799l4.044 7.005h9.462a.937.937 0 0 0 .937-.93m-.937-19.554h-6.232l-4.148 7.185l3.173 5.496h8.144V2.688a.937.937 0 0 0-.937-.93"/></svg>
+        <text x="201" y="141" text-anchor="middle" font-size="6.5">Affinity</text>
+        <rect class="px" style="animation-delay:30ms" x="171" y="104" width="4" height="4" fill="#91A9BF"/>
+      </g>
+
+      <g class="tile-motion" style="animation-delay:1265ms">
+        <rect x="243" y="99" width="70" height="50" fill="#202938" stroke="#647487" stroke-width="1"/>
+        <svg x="270" y="104" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#D3DCE8" d="M17.621 0 5.977.004c-1.37 0-2.756.345-3.762 1.11a4.925 4.925 0 0 0-1.61 2.003C.233 3.93 0 5.02 0 5.951l.012 12.2c.002 1.604.479 3.057 1.461 4.112.984 1.056 2.462 1.683 4.331 1.691L16.856 24c1.26.005 3.095-.036 4.303-.714 1.075-.605 2.025-1.556 2.497-2.984.278-.84.345-2.084.344-3.147l-.021-11.13c-.002-.888-.15-2.023-.547-2.934-.425-.976-1.181-1.815-2.322-2.425C20.353.26 19.123 0 17.622 0zm0 .93c1.378 0 2.538.295 3.04.565.977.523 1.544 1.166 1.889 1.96.315.721.47 1.793.473 2.572l.018 11.13c.002 1.013-.097 2.257-.298 2.86-.396 1.202-1.146 1.946-2.063 2.462-.814.457-2.612.593-3.82.588l-11.05-.044c-1.657-.007-2.832-.534-3.626-1.386-.792-.851-1.212-2.06-1.212-3.485L.999 5.95c0-.829.196-1.827.474-2.437.345-.757.75-1.207 1.365-1.674C3.585 1.27 4.868.97 6.08.97zm-5.66 3.423c-1.976.089-3.204 1.658-3.214 3.29.019 1.443 1.635 3.481 2.884 4.53.12.099.154.109.33.18.062.025.198-.047.327-.135.36-.245.993-.947 1.648-1.738a7.67 7.67 0 0 0 1.031-1.683c.409-.89.261-1.599.235-1.888a3.983 3.983 0 0 0-.99-1.692 3.36 3.36 0 0 0-2.251-.864zm4.172 7.922a10.185 10.185 0 0 0-3.244.61c-.15.058-.26.1-.374.17-.057.036-.11.135-.105.292.017.433.29 1.278.624 2.27.384 1.135 1.066 2.27 1.844 2.74a3.23 3.23 0 0 0 2.53.342c.832-.243 1.595-.868 1.962-1.546.986-1.818.19-3.548-1.121-4.417-.447-.296-1.133-.445-1.89-.46-.074 0-.15-.002-.226-.001zm-8.432.038a6.201 6.201 0 0 0-.752.047c-.596.078-.932.273-1.29.51a3.177 3.177 0 0 0-1.365 1.979c-.075.552-.086 1.053.033 1.507.433 1.389 1.326 2.222 2.847 2.452.636.028 1.37-.063 1.99-.45 1.269-.782 2.08-3.17 2.412-4.742.053-.176.035-.357-.013-.42-.005-.067-.044-.113-.19-.183-.398-.192-1.32-.417-2.375-.6a7.68 7.68 0 0 0-1.297-.1z"/></svg>
+        <text x="278" y="141" text-anchor="middle" font-size="6.5">DaVinci Resolve</text>
+        <rect class="px" style="animation-delay:33ms" x="248" y="104" width="4" height="4" fill="#91A9BF"/>
+      </g>
+
+
+</svg>

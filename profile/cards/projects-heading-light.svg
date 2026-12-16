@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="76" viewBox="0 0 1280 76" role="img" aria-label="ASH projects heading card">
+  <title>ASH projects heading card</title>
+  <style>
+    @font-face{font-family:JetBrainsMono;src:url(data:font/woff2;base64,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) format('woff2');font-style:normal;font-weight:400}
+    text{font-family:JetBrainsMono,monospace;fill:#303B4B}
+    .secondary{fill:#68788C}
+    .px{opacity:0;animation:square-cycle 12s steps(1,end) infinite;animation-fill-mode:both}
+    .tile-motion{transform-box:fill-box;transform-origin:center;animation:flip-cycle 12s ease-in-out infinite}
+    .log-row{animation:row-cycle 12s steps(1,end) infinite;animation-fill-mode:both}
+    .drop{transform-box:fill-box;transform-origin:center;animation:drop-cycle 12s cubic-bezier(.2,.8,.2,1) infinite}
+    .branch{stroke-dasharray:0 1000;animation:draw-branch 12s ease-in-out infinite}
+    .sweep{animation:sweep-name 12s ease-in-out infinite}
+    .highlight{animation:highlight-cycle 12s steps(1,end) infinite}
+    @keyframes square-cycle{0%,7%{opacity:0}8%,78%{opacity:1}86%,100%{opacity:0}}
+    @keyframes flip-cycle{0%,5%{opacity:0;transform:rotateY(90deg)}9%,78%{opacity:1;transform:rotateY(0)}86%,100%{opacity:0;transform:rotateY(-90deg)}}
+    @keyframes row-cycle{0%,7%{opacity:0}8%,78%{opacity:1}86%,100%{opacity:0}}
+    @keyframes drop-cycle{0%,7%{opacity:0;transform:translateY(-42px)}11%,78%{opacity:1;transform:translateY(0)}86%,100%{opacity:0;transform:translateY(28px)}}
+    @keyframes draw-branch{0%,8%{stroke-dasharray:0 1000}28%,80%{stroke-dasharray:1000 0}90%,100%{stroke-dasharray:0 1000}}
+    @keyframes sweep-name{0%,22%{transform:translateX(-180px);opacity:0}25%{opacity:.5}42%{transform:translateX(300px);opacity:0}100%{transform:translateX(300px);opacity:0}}
+    @keyframes highlight-cycle{0%,8%{opacity:0}10%,80%{opacity:1}88%,100%{opacity:0}}
+    @media(prefers-reduced-motion:reduce){.px,.tile-motion,.log-row,.drop,.branch,.sweep,.highlight{animation:none!important;opacity:1!important;transform:none!important;stroke-dasharray:1000 0!important}}
+  </style>
+  <defs>
+    <pattern id="work-grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#AAB4C2" stroke-width=".5" stroke-opacity=".16"/></pattern>
+  </defs>
+  <rect width="1280" height="76" fill="#E7EAF0"/>
+  <rect x="1" y="1" width="1278" height="74" fill="#F0F2F5" stroke="#AAB4C2" stroke-width="1"/>
+  <rect x="2" y="2" width="1276" height="18" fill="#E7EAF0"/>
+  <line x1="2" y1="20" x2="1278" y2="20" stroke="#AAB4C2" stroke-width="1"/>
+  <rect x="8" y="8" width="4" height="4" fill="#64849E"/>
+  <rect x="16" y="8" width="4" height="4" fill="#AAB4C2"/>
+  <rect x="24" y="8" width="4" height="4" fill="#AAB4C2"/>
+  <text x="36" y="13" font-size="7" class="secondary">ASH projects heading card</text>
+  <rect x="1269" y="7" width="4" height="4" fill="#64849E"/>
+
+    <text x="36" y="31" font-size="8" class="secondary">WORKSPACE / SELECTED PROJECTS / 04</text>
+    <text x="36" y="61" font-size="17">PROJECTS</text>
+    <text x="1228" y="52" font-size="8" text-anchor="end" class="secondary">OPEN PANELS / BUILDING / SHIPPED</text>
+
+</svg>

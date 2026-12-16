@@ -1,0 +1,132 @@
+{
+  "username": "ashlovesnoodle",
+  "name": "ASH",
+  "role": "Creative Technologist, Robotics Engineer and Designer",
+  "bio": "I build interactive digital experiences, robotics projects and cinematic websites.",
+  "location": "Lucknow, India",
+  "started": "2024",
+  "photo": "avatar.jpg",
+  "stack": [
+    "Java",
+    "Python",
+    "JavaScript",
+    "Node.js",
+    "HTML",
+    "CSS",
+    "Git",
+    "GitHub",
+    "Framer",
+    "Vercel",
+    "Affinity",
+    "DaVinci Resolve"
+  ],
+  "about": [
+    {
+      "date": "Today",
+      "message": "Building ASHFALL — developing a gaming project and its digital presence."
+    },
+    {
+      "date": "This week",
+      "message": "Learning software engineering, robotics, programming and interactive development."
+    },
+    {
+      "date": "Last month",
+      "message": "Shipped AquaInSAR-CONRAD-Challenge — first working project foundation, data contract, comparison protocol, Python validation, automated tests, QA report and documentation."
+    },
+    {
+      "date": "2024",
+      "message": "Started building."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Ashlovesmusic",
+      "url": "https://ashlovesmusic.vercel.app/",
+      "description": "My very own music player!",
+      "githubRepository": "Window",
+      "githubUrl": "https://github.com/ashlovesnoodle/Window",
+      "language": "HTML",
+      "tags": ["Music Archive", "Web Development", "Retro Internet"]
+    },
+    {
+      "name": "ASHFALL",
+      "url": "",
+      "description": "A gaming project focused on building an interactive gaming experience and its digital identity.",
+      "githubRepository": "ASHFALL",
+      "githubUrl": "https://github.com/ashlovesnoodle/ASHFALL",
+      "language": "TypeScript",
+      "tags": ["Game Development", "Interactive", "Creative Technology"]
+    },
+    {
+      "name": "A90sKid",
+      "url": "https://sad-tau-six.vercel.app/",
+      "description": "An interactive 3D experience recreating the nostalgia of growing up in the 1990s and 2000s, featuring a retro desktop environment, classic applications, Minecraft, Minesweeper, an MP3 player and Polaroid-inspired elements. Won CodeDay Lucknow first overall and Best in Show.",
+      "githubRepository": "Yay",
+      "githubUrl": "https://github.com/ashlovesnoodle/Yay",
+      "language": "TypeScript",
+      "tags": ["3D Experience", "Nostalgia", "Interactive Design"]
+    },
+    {
+      "name": "AquaInSAR-CONRAD-Challenge",
+      "url": "https://github.com/theshantanujoshi/AquaInSAR-CONRAD-Challenge",
+      "description": "An engineering and research project featuring a structured data contract, comparison protocol, Python validation, automated tests, QA reporting and documentation.",
+      "githubRepository": "theshantanujoshi/AquaInSAR-CONRAD-Challenge",
+      "githubUrl": "https://github.com/theshantanujoshi/AquaInSAR-CONRAD-Challenge",
+      "language": "Python",
+      "languageOverride": true,
+      "tags": ["Research", "Python", "Engineering"]
+    }
+  ],
+  "links": [
+    {
+      "label": "X",
+      "url": "https://x.com/ashlovesnoodle",
+      "icon": "X"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/ashlovesnoodle/",
+      "icon": "Instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ashlovesnoodle",
+      "icon": "GitHub"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/ashlovesnoodle/",
+      "icon": "LinkedIn"
+    },
+    {
+      "label": "Website",
+      "url": "https://ashlovesnoodle.us/",
+      "icon": "Website"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:apsinghftp13@gmail.com",
+      "icon": "Email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "background": "#E7EAF0",
+      "card": "#F0F2F5",
+      "border": "#AAB4C2",
+      "text": "#303B4B",
+      "secondary": "#68788C",
+      "accent": "#64849E",
+      "squares": ["#D8DFE8", "#BCC8D6", "#9FB1C4", "#8199B1", "#64849E"]
+    },
+    "dark": {
+      "background": "#202938",
+      "card": "#293647",
+      "border": "#647487",
+      "text": "#D3DCE8",
+      "secondary": "#8999AC",
+      "accent": "#91A9BF",
+      "squares": ["#344255", "#4A5E74", "#637D96", "#7C97B0", "#91A9BF"]
+    }
+  }
+}
