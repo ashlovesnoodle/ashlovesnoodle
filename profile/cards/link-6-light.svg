@@ -36,7 +36,7 @@
 
     <rect x="1" y="1" width="278" height="70" fill="#F0F2F5" stroke="#AAB4C2" stroke-width="2"/>
     <svg x="24" y="27" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#303B4B" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M2 5h20v14H2zM2 6l10 8 10-8"/></svg>
-    <text x="64" y="49" font-size="13">Email</text>
+    <text x="64" y="49" font-size="15.6">Email</text>
     <rect class="px" style="--i:0" x="257" y="12" width="8" height="8" fill="#8199B1"/>
 
 </svg>

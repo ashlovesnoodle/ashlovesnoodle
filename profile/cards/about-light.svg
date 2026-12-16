@@ -34,42 +34,42 @@
   <text x="36" y="13" font-size="7" class="secondary">ASH about card</text>
   <rect x="289" y="7" width="4" height="4" fill="#64849E"/>
 
-    <text x="14" y="38" font-size="8" class="secondary">ABOUT / RECENT ACTIVITY</text>
-    <text x="14" y="366" font-size="6.5" class="secondary">4 ENTRIES / NEWEST FIRST</text>
+    <text x="14" y="38" font-size="9.6" class="secondary">ABOUT / RECENT ACTIVITY</text>
+    <text x="14" y="366" font-size="7.8" class="secondary">4 ENTRIES / NEWEST FIRST</text>
 
       <g class="log-row" style="animation-delay:0ms">
       <rect x="12" y="44" width="276" height="68" fill="#E7EAF0" stroke="#AAB4C2" stroke-width="1"/>
-      <text x="20" y="57" font-size="7" class="secondary">01</text>
-      <text x="43" y="57" font-size="7" class="secondary">TODAY</text>
-      <text x="20" y="71" font-size="7.2">Building ASHFALL — developing a gaming project</text><text x="20" y="80" font-size="7.2">and its digital presence.</text>
-      <text x="20" y="105" font-size="6.5" class="secondary">5f59e82</text>
+      <text x="20" y="57" font-size="8.4" class="secondary">01</text>
+      <text x="43" y="57" font-size="8.4" class="secondary">TODAY</text>
+      <text x="20" y="71" font-size="8.6">Building ASHFALL — developing a gaming project</text><text x="20" y="80" font-size="8.6">and its digital presence.</text>
+      <text x="20" y="105" font-size="7.8" class="secondary">5f59e82</text>
       <rect class="px" style="animation-delay:0ms" x="272" y="52" width="6" height="6" fill="#64849E"/>
       </g>
 
       <g class="log-row" style="animation-delay:240ms">
       <rect x="12" y="122" width="276" height="68" fill="#E7EAF0" stroke="#AAB4C2" stroke-width="1"/>
-      <text x="20" y="135" font-size="7" class="secondary">02</text>
-      <text x="43" y="135" font-size="7" class="secondary">THIS WEEK</text>
-      <text x="20" y="149" font-size="7.2">Learning software engineering, robotics,</text><text x="20" y="158" font-size="7.2">programming and interactive development.</text>
-      <text x="20" y="183" font-size="6.5" class="secondary">7764366</text>
+      <text x="20" y="135" font-size="8.4" class="secondary">02</text>
+      <text x="43" y="135" font-size="8.4" class="secondary">THIS WEEK</text>
+      <text x="20" y="149" font-size="8.6">Learning software engineering, robotics,</text><text x="20" y="158" font-size="8.6">programming and interactive development.</text>
+      <text x="20" y="183" font-size="7.8" class="secondary">7764366</text>
       <rect class="px" style="animation-delay:120ms" x="272" y="130" width="6" height="6" fill="#64849E"/>
       </g>
 
       <g class="log-row" style="animation-delay:480ms">
       <rect x="12" y="200" width="276" height="68" fill="#E7EAF0" stroke="#AAB4C2" stroke-width="1"/>
-      <text x="20" y="213" font-size="7" class="secondary">03</text>
-      <text x="43" y="213" font-size="7" class="secondary">LAST MONTH</text>
-      <text x="20" y="227" font-size="7.2">Shipped AquaInSAR-CONRAD-Challenge — first</text><text x="20" y="236" font-size="7.2">working project foundation, data contract,</text><text x="20" y="245" font-size="7.2">comparison protocol, Python validation,</text><text x="20" y="254" font-size="7.2">automated tests, QA report and documentation.</text>
-      <text x="20" y="261" font-size="6.5" class="secondary">bffab48</text>
+      <text x="20" y="213" font-size="8.4" class="secondary">03</text>
+      <text x="43" y="213" font-size="8.4" class="secondary">LAST MONTH</text>
+      <text x="20" y="227" font-size="8.6">Shipped AquaInSAR-CONRAD-Challenge — first</text><text x="20" y="236" font-size="8.6">working project foundation, data contract,</text><text x="20" y="245" font-size="8.6">comparison protocol, Python validation,</text><text x="20" y="254" font-size="8.6">automated tests, QA report and documentation.</text>
+      <text x="20" y="261" font-size="7.8" class="secondary">bffab48</text>
       <rect class="px" style="animation-delay:240ms" x="272" y="208" width="6" height="6" fill="#64849E"/>
       </g>
 
       <g class="log-row" style="animation-delay:720ms">
       <rect x="12" y="278" width="276" height="68" fill="#E7EAF0" stroke="#AAB4C2" stroke-width="1"/>
-      <text x="20" y="291" font-size="7" class="secondary">04</text>
-      <text x="43" y="291" font-size="7" class="secondary">2024</text>
-      <text x="20" y="305" font-size="7.2">Started building.</text>
-      <text x="20" y="339" font-size="6.5" class="secondary">434f056</text>
+      <text x="20" y="291" font-size="8.4" class="secondary">04</text>
+      <text x="43" y="291" font-size="8.4" class="secondary">2024</text>
+      <text x="20" y="305" font-size="8.6">Started building.</text>
+      <text x="20" y="339" font-size="7.8" class="secondary">434f056</text>
       <rect class="px" style="animation-delay:360ms" x="272" y="286" width="6" height="6" fill="#64849E"/>
       </g>
 

@@ -34,8 +34,8 @@
   <text x="36" y="13" font-size="7" class="secondary">ASH projects heading card</text>
   <rect x="1269" y="7" width="4" height="4" fill="#91A9BF"/>
 
-    <text x="36" y="31" font-size="8" class="secondary">WORKSPACE / SELECTED PROJECTS / 04</text>
-    <text x="36" y="61" font-size="17">PROJECTS</text>
-    <text x="1228" y="52" font-size="8" text-anchor="end" class="secondary">OPEN PANELS / BUILDING / SHIPPED</text>
+    <text x="36" y="31" font-size="8.8" class="secondary">WORKSPACE / SELECTED PROJECTS / 04</text>
+    <text x="36" y="61" font-size="18.7">PROJECTS</text>
+    <text x="1228" y="52" font-size="8.8" text-anchor="end" class="secondary">OPEN PANELS / BUILDING / SHIPPED</text>
 
 </svg>

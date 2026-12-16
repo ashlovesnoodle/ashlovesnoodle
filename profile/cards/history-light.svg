@@ -35,42 +35,42 @@
   <rect x="629" y="7" width="4" height="4" fill="#64849E"/>
 
     <rect x="12" y="31" width="616" height="22" fill="#E7EAF0" stroke="#AAB4C2" stroke-width="1"/>
-    <text x="20" y="45" font-size="7" class="secondary">~/profile $ git log --graph --oneline</text>
-    <text x="601" y="45" text-anchor="end" font-size="7" class="secondary">HEAD -&gt; main</text>
+    <text x="20" y="45" font-size="7.7" class="secondary">~/profile $ git log --graph --oneline</text>
+    <text x="601" y="45" text-anchor="end" font-size="7.7" class="secondary">HEAD -&gt; main</text>
     <line x1="40" y1="60" x2="40" y2="230" stroke="#AAB4C2" stroke-width="1"/>
 
       <g class="log-row" style="animation-delay:0ms">
-        <text x="16" y="68" font-size="7" class="secondary">01</text>
+        <text x="16" y="68" font-size="7.7" class="secondary">01</text>
         <rect x="37" y="59" width="7" height="7" fill="#64849E"/>
-        <text x="54" y="68" font-size="8" class="secondary">5f59e82</text>
-        <text x="618" y="68" font-size="7" text-anchor="end" class="secondary">Today</text>
-        <text x="128" y="68" font-size="7.5">Building ASHFALL — developing a gaming project and its</text><text x="128" y="78" font-size="7.5">digital presence.</text>
+        <text x="54" y="68" font-size="8.8" class="secondary">5f59e82</text>
+        <text x="618" y="68" font-size="7.7" text-anchor="end" class="secondary">Today</text>
+        <text x="128" y="68" font-size="8.3">Building ASHFALL — developing a gaming project and its</text><text x="128" y="78" font-size="8.3">digital presence.</text>
       </g>
 
       <g class="log-row" style="animation-delay:260ms">
-        <text x="16" y="118" font-size="7" class="secondary">02</text>
+        <text x="16" y="118" font-size="7.7" class="secondary">02</text>
         <rect x="37" y="109" width="7" height="7" fill="#64849E"/>
-        <text x="54" y="118" font-size="8" class="secondary">7764366</text>
-        <text x="618" y="118" font-size="7" text-anchor="end" class="secondary">This week</text>
-        <text x="128" y="118" font-size="7.5">Learning software engineering, robotics, programming and</text><text x="128" y="128" font-size="7.5">interactive development.</text>
+        <text x="54" y="118" font-size="8.8" class="secondary">7764366</text>
+        <text x="618" y="118" font-size="7.7" text-anchor="end" class="secondary">This week</text>
+        <text x="128" y="118" font-size="8.3">Learning software engineering, robotics, programming and</text><text x="128" y="128" font-size="8.3">interactive development.</text>
       </g>
 
       <g class="log-row" style="animation-delay:520ms">
-        <text x="16" y="168" font-size="7" class="secondary">03</text>
+        <text x="16" y="168" font-size="7.7" class="secondary">03</text>
         <rect x="37" y="159" width="7" height="7" fill="#64849E"/>
-        <text x="54" y="168" font-size="8" class="secondary">bffab48</text>
-        <text x="618" y="168" font-size="7" text-anchor="end" class="secondary">Last month</text>
-        <text x="128" y="168" font-size="7.5">Shipped AquaInSAR-CONRAD-Challenge — first working project</text><text x="128" y="178" font-size="7.5">foundation, data contract, comparison protocol, Python</text><text x="128" y="188" font-size="7.5">validation, automated tests, QA report and documentation.</text>
+        <text x="54" y="168" font-size="8.8" class="secondary">bffab48</text>
+        <text x="618" y="168" font-size="7.7" text-anchor="end" class="secondary">Last month</text>
+        <text x="128" y="168" font-size="8.3">Shipped AquaInSAR-CONRAD-Challenge — first working project</text><text x="128" y="178" font-size="8.3">foundation, data contract, comparison protocol, Python</text><text x="128" y="188" font-size="8.3">validation, automated tests, QA report and documentation.</text>
       </g>
 
       <g class="log-row" style="animation-delay:780ms">
-        <text x="16" y="218" font-size="7" class="secondary">04</text>
+        <text x="16" y="218" font-size="7.7" class="secondary">04</text>
         <rect x="37" y="209" width="7" height="7" fill="#64849E"/>
-        <text x="54" y="218" font-size="8" class="secondary">434f056</text>
-        <text x="618" y="218" font-size="7" text-anchor="end" class="secondary">2024</text>
-        <text x="128" y="218" font-size="7.5">Started building.</text>
+        <text x="54" y="218" font-size="8.8" class="secondary">434f056</text>
+        <text x="618" y="218" font-size="7.7" text-anchor="end" class="secondary">2024</text>
+        <text x="128" y="218" font-size="8.3">Started building.</text>
       </g>
 
-    <text x="18" y="256" font-size="7" class="secondary">COMMIT HISTORY / NEWEST FIRST</text>
+    <text x="18" y="256" font-size="7.7" class="secondary">COMMIT HISTORY / NEWEST FIRST</text>
 
 </svg>

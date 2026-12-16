@@ -34,30 +34,30 @@
   <text x="36" y="13" font-size="7" class="secondary">ASH stats card</text>
   <rect x="289" y="7" width="4" height="4" fill="#91A9BF"/>
 
-    <text x="14" y="52" font-size="8" class="secondary">SYSTEM / GITHUB METRICS</text>
-    <rect x="172" y="26" width="116" height="15" fill="#202938" stroke="#647487" stroke-width="1"/><text x="230" y="36" text-anchor="middle" font-size="6.5" class="secondary">LIVE / 2026-12-16</text>
+    <text x="14" y="52" font-size="9.6" class="secondary">SYSTEM / GITHUB METRICS</text>
+    <rect x="172" y="26" width="116" height="15" fill="#202938" stroke="#647487" stroke-width="1"/><text x="230" y="36" text-anchor="middle" font-size="7.8" class="secondary">LIVE / 2026-12-16</text>
     <line x1="18" y1="185" x2="282" y2="185" stroke="#647487" stroke-width="1"/>
 
-      <text x="37" y="84" text-anchor="middle" font-size="8">53</text>
+      <text x="37" y="84" text-anchor="middle" font-size="9.6">53</text>
       <rect class="drop" style="animation-delay:0ms" x="22" y="174" width="30" height="8" fill="#4A5E74"/><rect class="drop" style="animation-delay:55ms" x="22" y="163" width="30" height="8" fill="#4A5E74"/><rect class="drop" style="animation-delay:110ms" x="22" y="152" width="30" height="8" fill="#4A5E74"/><rect class="drop" style="animation-delay:165ms" x="22" y="141" width="30" height="8" fill="#637D96"/><rect class="drop" style="animation-delay:220ms" x="22" y="130" width="30" height="8" fill="#637D96"/><rect class="drop" style="animation-delay:275ms" x="22" y="119" width="30" height="8" fill="#7C97B0"/><rect class="drop" style="animation-delay:330ms" x="22" y="108" width="30" height="8" fill="#7C97B0"/><rect class="drop" style="animation-delay:385ms" x="22" y="97" width="30" height="8" fill="#91A9BF"/><rect class="drop" style="animation-delay:440ms" x="22" y="86" width="30" height="8" fill="#91A9BF"/>
-      <text x="37" y="204" text-anchor="middle" font-size="6" class="secondary">COMMITS</text>
+      <text x="37" y="204" text-anchor="middle" font-size="7.2" class="secondary">COMMITS</text>
 
-      <text x="91" y="152" text-anchor="middle" font-size="8">2</text>
+      <text x="91" y="152" text-anchor="middle" font-size="9.6">2</text>
       <rect class="drop" style="animation-delay:660ms" x="76" y="174" width="30" height="8" fill="#4A5E74"/><rect class="drop" style="animation-delay:715ms" x="76" y="163" width="30" height="8" fill="#637D96"/><rect class="drop" style="animation-delay:770ms" x="76" y="152" width="30" height="8" fill="#7C97B0"/>
-      <text x="91" y="204" text-anchor="middle" font-size="6" class="secondary">PRS</text>
+      <text x="91" y="204" text-anchor="middle" font-size="7.2" class="secondary">PRS</text>
 
-      <text x="145" y="178" text-anchor="middle" font-size="8">0</text>
+      <text x="145" y="178" text-anchor="middle" font-size="9.6">0</text>
 
-      <text x="145" y="204" text-anchor="middle" font-size="6" class="secondary">ISSUES</text>
+      <text x="145" y="204" text-anchor="middle" font-size="7.2" class="secondary">ISSUES</text>
 
-      <text x="199" y="162" text-anchor="middle" font-size="8">1</text>
+      <text x="199" y="162" text-anchor="middle" font-size="9.6">1</text>
       <rect class="drop" style="animation-delay:1980ms" x="184" y="174" width="30" height="8" fill="#4A5E74"/><rect class="drop" style="animation-delay:2035ms" x="184" y="163" width="30" height="8" fill="#637D96"/>
-      <text x="199" y="204" text-anchor="middle" font-size="6" class="secondary">STARS</text>
+      <text x="199" y="204" text-anchor="middle" font-size="7.2" class="secondary">STARS</text>
 
-      <text x="253" y="121" text-anchor="middle" font-size="8">10</text>
+      <text x="253" y="121" text-anchor="middle" font-size="9.6">10</text>
       <rect class="drop" style="animation-delay:2640ms" x="238" y="174" width="30" height="8" fill="#4A5E74"/><rect class="drop" style="animation-delay:2695ms" x="238" y="163" width="30" height="8" fill="#4A5E74"/><rect class="drop" style="animation-delay:2750ms" x="238" y="152" width="30" height="8" fill="#637D96"/><rect class="drop" style="animation-delay:2805ms" x="238" y="141" width="30" height="8" fill="#7C97B0"/><rect class="drop" style="animation-delay:2860ms" x="238" y="130" width="30" height="8" fill="#7C97B0"/><rect class="drop" style="animation-delay:2915ms" x="238" y="119" width="30" height="8" fill="#91A9BF"/>
-      <text x="253" y="204" text-anchor="middle" font-size="6" class="secondary">REPOS</text>
+      <text x="253" y="204" text-anchor="middle" font-size="7.2" class="secondary">REPOS</text>
 
-    <text x="18" y="229" font-size="6.5" class="secondary">COMMITS / PULLS / ISSUES / STARS / REPOS</text>
+    <text x="18" y="229" font-size="7.8" class="secondary">COMMITS / PULLS / ISSUES / STARS / REPOS</text>
 
 </svg>

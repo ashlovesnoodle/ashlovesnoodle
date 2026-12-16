@@ -35,20 +35,20 @@
   <rect x="619" y="7" width="4" height="4" fill="#91A9BF"/>
 
     <rect class="px" style="--i:0" x="30" y="32" width="8" height="8" fill="#7C97B0"/>
-    <text x="30" y="59" font-size="17">A90sKid</text>
+    <text x="30" y="59" font-size="18.7">A90sKid</text>
     <rect x="30" y="76" width="10" height="10" fill="#7C97B0"/>
-    <text x="48" y="85" font-size="10" class="secondary">TypeScript</text>
+    <text x="48" y="85" font-size="11.0" class="secondary">TypeScript</text>
     <line x1="30" y1="99" x2="598" y2="99" stroke="#647487" stroke-width="1.5"/>
-    <text x="30" y="123" font-size="10.5">An interactive 3D experience recreating the nostalgia of growing up in the</text><text x="30" y="138" font-size="10.5">1990s and 2000s, featuring a retro desktop environment, classic applications,</text><text x="30" y="153" font-size="10.5">Minecraft, Minesweeper, an MP3 player and Polaroid-inspired elements. Won</text><text x="30" y="168" font-size="10.5">CodeDay Lucknow first overall and Best in Show.</text>
+    <text x="30" y="123" font-size="11.6">An interactive 3D experience recreating the nostalgia of growing up in the</text><text x="30" y="138" font-size="11.6">1990s and 2000s, featuring a retro desktop environment, classic applications,</text><text x="30" y="153" font-size="11.6">Minecraft, Minesweeper, an MP3 player and Polaroid-inspired elements. Won</text><text x="30" y="168" font-size="11.6">CodeDay Lucknow first overall and Best in Show.</text>
 
       <rect x="30" y="194" width="109" height="20" fill="none" stroke="#647487" stroke-width="1.5"/>
-      <text x="39" y="208" font-size="9" class="secondary">3D Experience</text>
+      <text x="39" y="208" font-size="9.9" class="secondary">3D Experience</text>
 
       <rect x="204" y="194" width="81" height="20" fill="none" stroke="#647487" stroke-width="1.5"/>
-      <text x="213" y="208" font-size="9" class="secondary">Nostalgia</text>
+      <text x="213" y="208" font-size="9.9" class="secondary">Nostalgia</text>
 
       <rect x="378" y="194" width="144" height="20" fill="none" stroke="#647487" stroke-width="1.5"/>
-      <text x="387" y="208" font-size="9" class="secondary">Interactive Design</text>
+      <text x="387" y="208" font-size="9.9" class="secondary">Interactive Design</text>
 
 
 </svg>

@@ -84,7 +84,10 @@ for (const themeName of themeNames) {
       for (const character of string) textCharacters.add(character);
       return escapeXml(string);
     };
-    const body = renderBody(tx);
+    const fontScale = width <= 300 ? 1.2 : 1.1;
+    const body = renderBody(tx).replace(/font-size="([\d.]+)"/g, (_, size) =>
+      `font-size="${(Number(size) * fontScale).toFixed(1)}"`
+    );
     for (const match of body.matchAll(/<text\b[^>]*>([\s\S]*?)<\/text>/g)) {
       for (const character of decodeXml(match[1])) textCharacters.add(character);
     }

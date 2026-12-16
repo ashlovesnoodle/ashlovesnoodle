@@ -35,20 +35,20 @@
   <rect x="619" y="7" width="4" height="4" fill="#64849E"/>
 
     <rect class="px" style="--i:0" x="30" y="32" width="8" height="8" fill="#64849E"/>
-    <text x="30" y="59" font-size="17">AquaInSAR-CONRAD-Challenge</text>
+    <text x="30" y="59" font-size="18.7">AquaInSAR-CONRAD-Challenge</text>
     <rect x="30" y="76" width="10" height="10" fill="#64849E"/>
-    <text x="48" y="85" font-size="10" class="secondary">Python</text>
+    <text x="48" y="85" font-size="11.0" class="secondary">Python</text>
     <line x1="30" y1="99" x2="598" y2="99" stroke="#AAB4C2" stroke-width="1.5"/>
-    <text x="30" y="123" font-size="10.5">An engineering and research project featuring a structured data contract,</text><text x="30" y="138" font-size="10.5">comparison protocol, Python validation, automated tests, QA reporting and</text><text x="30" y="153" font-size="10.5">documentation.</text>
+    <text x="30" y="123" font-size="11.6">An engineering and research project featuring a structured data contract,</text><text x="30" y="138" font-size="11.6">comparison protocol, Python validation, automated tests, QA reporting and</text><text x="30" y="153" font-size="11.6">documentation.</text>
 
       <rect x="30" y="179" width="74" height="20" fill="none" stroke="#AAB4C2" stroke-width="1.5"/>
-      <text x="39" y="193" font-size="9" class="secondary">Research</text>
+      <text x="39" y="193" font-size="9.9" class="secondary">Research</text>
 
       <rect x="204" y="179" width="70" height="20" fill="none" stroke="#AAB4C2" stroke-width="1.5"/>
-      <text x="213" y="193" font-size="9" class="secondary">Python</text>
+      <text x="213" y="193" font-size="9.9" class="secondary">Python</text>
 
       <rect x="378" y="179" width="95" height="20" fill="none" stroke="#AAB4C2" stroke-width="1.5"/>
-      <text x="387" y="193" font-size="9" class="secondary">Engineering</text>
+      <text x="387" y="193" font-size="9.9" class="secondary">Engineering</text>
 
 
 </svg>
