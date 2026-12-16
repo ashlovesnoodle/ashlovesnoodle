@@ -1,10 +1,14 @@
 <!-- Generated from profile/config.json by profile/render.mjs. -->
 
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+  <img src="profile/cards/header-light.svg" width="100%" alt="ASH contribution visualization and profile identity">
+</picture>
 <table width="100%" cellpadding="0" cellspacing="0">
   <tbody>
     <tr>
-      <td width="24.25%" valign="top">
+      <td width="50%" valign="top">
         <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/profile-dark.svg">
   <img src="profile/cards/profile-light.svg" width="100%" alt="ASH profile, role, location, and current project">
@@ -14,36 +18,22 @@
   <img src="profile/cards/music-light.svg" width="100%" alt="Ashlovesmusic album-art player panel">
 </picture></a><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
-  <img src="profile/cards/about-light.svg" width="100%" alt="Recent commits in a track-list layout">
-</picture>
-      </td>
-      <td width="56.34%" valign="top">
-        <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
-  <img src="profile/cards/header-light.svg" width="100%" alt="ASH contribution visualization and profile identity">
-</picture><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/history-dark.svg">
-  <img src="profile/cards/history-light.svg" width="100%" alt="Git log history in an editor-style panel">
-</picture><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
-  <img src="profile/cards/stack-light.svg" width="100%" alt="Verified tools and technologies: Java, Python, JavaScript, Node.js, HTML, CSS, Git, GitHub, Framer, Vercel, Affinity, DaVinci Resolve">
-</picture>
-      </td>
-      <td width="19.41%" valign="top">
-        <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
-  <img src="profile/cards/stats-light.svg" width="100%" alt="GitHub statistics monitor">
-</picture><br>
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
   <img src="profile/cards/languages-light.svg" width="100%" alt="Programming languages by repository size">
 </picture><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <img src="profile/cards/streak-light.svg" width="100%" alt="Recent contribution activity and streaks">
+</picture>
+      </td>
+      <td width="50%" valign="top">
+        <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+  <img src="profile/cards/about-light.svg" width="100%" alt="Recent commits in a track-list layout">
+</picture><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <img src="profile/cards/stats-light.svg" width="100%" alt="GitHub statistics monitor">
 </picture><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/files-dark.svg">
@@ -53,6 +43,16 @@
     </tr>
   </tbody>
 </table>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/history-dark.svg">
+  <img src="profile/cards/history-light.svg" width="100%" alt="Git log history in an editor-style panel">
+</picture>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+  <img src="profile/cards/stack-light.svg" width="100%" alt="Verified tools and technologies: Java, Python, JavaScript, Node.js, HTML, CSS, Git, GitHub, Framer, Vercel, Affinity, DaVinci Resolve">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">

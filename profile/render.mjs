@@ -196,7 +196,7 @@ function svgDocument(name, width, height, theme, body, fontBase64, title) {
 function renderProfilePanel(theme, pixels, tx) {
   const avatar = renderAvatarPixels(theme, pixels, 18, 38, 2.3, 1.8);
   const role = wrap(config.role, 37);
-  const bio = wrap(config.bio, 49);
+  const bio = wrap(config.bio, 43);
   return `
     <text x="118" y="53" font-size="20">${tx(config.name)}</text>
     <text x="118" y="70" font-size="8" class="secondary">${tx(`PROFILE / SINCE ${config.started}`)}</text>
@@ -305,7 +305,7 @@ function renderAbout(theme, tx) {
       <text x="20" y="${y + 13}" font-size="7" class="secondary">${tx(String(index + 1).padStart(2, '0'))}</text>
       <text x="43" y="${y + 13}" font-size="7" class="secondary">${tx(commit.date.toUpperCase())}</text>
       ${message.slice(0, 5).map((line, lineIndex) => `<text x="20" y="${y + 27 + lineIndex * 9}" font-size="7.2">${tx(line)}</text>`).join('')}
-      <text x="20" y="${y + 61}" font-size="6.5" class="secondary">${tx(hash)}</text>
+      <text x="20" y="${y + 65}" font-size="6.5" class="secondary">${tx(hash)}</text>
       <rect class="px" style="animation-delay:${index * 120}ms" x="272" y="${y + 8}" width="6" height="6" fill="${theme.accent}"/>
       </g>
     `;
@@ -613,34 +613,32 @@ function renderReadme() {
     `<p align="center"><sub>${label}</sub><br>\n${cards.join('\n')}\n</p>`;
   const stacked = (cards) => cards.join('<br>\n');
   const workstation = `
+${picture('header', `${config.name} contribution visualization and profile identity`)}
 <table width="100%" cellpadding="0" cellspacing="0">
   <tbody>
     <tr>
-      <td width="24.25%" valign="top">
+      <td width="50%" valign="top">
         ${stacked([
     picture('profile', 'ASH profile, role, location, and current project'),
     `<a href="${escapeHtml(config.projects[0].url)}">${picture('music', 'Ashlovesmusic album-art player panel')}</a>`,
-    picture('about', 'Recent commits in a track-list layout')
-  ])}
-      </td>
-      <td width="56.34%" valign="top">
-        ${stacked([
-    picture('header', `${config.name} contribution visualization and profile identity`),
-    picture('history', 'Git log history in an editor-style panel'),
-    picture('stack', `Verified tools and technologies: ${config.stack.join(', ')}`)
-  ])}
-      </td>
-      <td width="19.41%" valign="top">
-        ${stacked([
-    picture('stats', 'GitHub statistics monitor'),
     picture('languages', 'Programming languages by repository size'),
-    picture('streak', 'Recent contribution activity and streaks'),
+    picture('streak', 'Recent contribution activity and streaks')
+  ])}
+      </td>
+      <td width="50%" valign="top">
+        ${stacked([
+    picture('about', 'Recent commits in a track-list layout'),
+    picture('stats', 'GitHub statistics monitor'),
     picture('files', 'Project file manager and important links')
   ])}
       </td>
     </tr>
   </tbody>
-</table>`;
+</table>
+<br>
+${picture('history', 'Git log history in an editor-style panel')}
+<br>
+${picture('stack', `Verified tools and technologies: ${config.stack.join(', ')}`)}`;
   const lowerSections = [
     picture('projects-heading', 'Workspace / selected projects'),
     paragraph(projectCards.slice(0, 2)),
@@ -676,22 +674,22 @@ function renderPreview() {
     </div>
     <div class="window-body">
       <div class="workstation">
-        <div class="column left-column">
-          ${card(themeName, 'profile', 'ASH profile, role, location, and current project')}
-          <a href="${escapeHtml(config.projects[0].url)}">${card(themeName, 'music', 'Ashlovesmusic album-art player panel')}</a>
-          ${card(themeName, 'about', 'Recent commits in a track-list layout')}
+        <div class="full">${card(themeName, 'header', 'ASH contribution visualization and profile identity')}</div>
+        <div class="monitor-panels">
+          <div class="column left-column">
+            ${card(themeName, 'profile', 'ASH profile, role, location, and current project')}
+            <a href="${escapeHtml(config.projects[0].url)}">${card(themeName, 'music', 'Ashlovesmusic album-art player panel')}</a>
+            ${card(themeName, 'languages', 'Programming languages by repository size')}
+            ${card(themeName, 'streak', 'Recent contribution activity and streaks')}
+          </div>
+          <div class="column right-column">
+            ${card(themeName, 'about', 'Recent commits in a track-list layout')}
+            ${card(themeName, 'stats', 'GitHub statistics monitor')}
+            ${card(themeName, 'files', 'Project file manager and important links')}
+          </div>
         </div>
-        <div class="column center-column">
-          ${card(themeName, 'header', 'ASH contribution visualization and profile identity')}
-          ${card(themeName, 'history', 'Git log history in an editor-style panel')}
-          ${card(themeName, 'stack', 'Verified tools and technologies')}
-        </div>
-        <div class="column right-column">
-          ${card(themeName, 'stats', 'GitHub statistics monitor')}
-          ${card(themeName, 'languages', 'Programming languages by repository size')}
-          ${card(themeName, 'streak', 'Recent contribution activity and streaks')}
-          ${card(themeName, 'files', 'Project file manager and important links')}
-        </div>
+        <div class="full">${card(themeName, 'history', 'Git log history in an editor-style panel')}</div>
+        <div class="full">${card(themeName, 'stack', 'Verified tools and technologies')}</div>
       </div>
       <div class="full">${card(themeName, 'projects-heading', 'Projects')}</div>
       <div class="gallery">${projectCards.join('')}</div>
@@ -729,7 +727,8 @@ function renderPreview() {
     .dark .window-body{background:${config.colors.dark.background}}
     .light{color-scheme:light}
     .dark{color-scheme:dark}
-    .workstation{display:grid;grid-template-columns:24.25fr 56.34fr 19.41fr;gap:4px;align-items:start}
+    .workstation{display:grid;grid-template-columns:1fr;gap:4px;align-items:start}
+    .monitor-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;align-items:start}
     .column{display:grid;gap:4px;align-content:start;min-width:0}
     .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:var(--section-gap) 0}
     .full{margin:var(--section-gap) 0}
@@ -739,7 +738,7 @@ function renderPreview() {
     .section-label{margin:8px 0 2px;color:${config.colors.light.secondary};font:7px "SFMono-Regular",Consolas,monospace;letter-spacing:.1em;text-align:center}
     .dark .section-label{color:${config.colors.dark.secondary}}
     .link-buttons{grid-template-columns:repeat(3,23%);justify-content:center;column-gap:4%;row-gap:6px}
-    @media(max-width:900px){:root{--section-gap:6px}body{padding:12px}.desktop{width:100%}.preview{margin-bottom:16px}.window-body{padding:6px}.workstation{grid-template-columns:1fr}.gallery{grid-template-columns:1fr;gap:6px}.buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}}
+    @media(max-width:700px){:root{--section-gap:6px}body{padding:12px}.desktop{width:100%}.preview{margin-bottom:16px}.window-body{padding:6px}.monitor-panels,.gallery{grid-template-columns:1fr;gap:6px}.buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}}
   </style>
 </head>
 <body>

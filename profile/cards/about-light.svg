@@ -42,7 +42,7 @@
       <text x="20" y="57" font-size="8.4" class="secondary">01</text>
       <text x="43" y="57" font-size="8.4" class="secondary">TODAY</text>
       <text x="20" y="71" font-size="8.6">Building ASHFALL — developing a gaming project</text><text x="20" y="80" font-size="8.6">and its digital presence.</text>
-      <text x="20" y="105" font-size="7.8" class="secondary">5f59e82</text>
+      <text x="20" y="109" font-size="7.8" class="secondary">5f59e82</text>
       <rect class="px" style="animation-delay:0ms" x="272" y="52" width="6" height="6" fill="#64849E"/>
       </g>
 
@@ -51,7 +51,7 @@
       <text x="20" y="135" font-size="8.4" class="secondary">02</text>
       <text x="43" y="135" font-size="8.4" class="secondary">THIS WEEK</text>
       <text x="20" y="149" font-size="8.6">Learning software engineering, robotics,</text><text x="20" y="158" font-size="8.6">programming and interactive development.</text>
-      <text x="20" y="183" font-size="7.8" class="secondary">7764366</text>
+      <text x="20" y="187" font-size="7.8" class="secondary">7764366</text>
       <rect class="px" style="animation-delay:120ms" x="272" y="130" width="6" height="6" fill="#64849E"/>
       </g>
 
@@ -60,7 +60,7 @@
       <text x="20" y="213" font-size="8.4" class="secondary">03</text>
       <text x="43" y="213" font-size="8.4" class="secondary">LAST MONTH</text>
       <text x="20" y="227" font-size="8.6">Shipped AquaInSAR-CONRAD-Challenge — first</text><text x="20" y="236" font-size="8.6">working project foundation, data contract,</text><text x="20" y="245" font-size="8.6">comparison protocol, Python validation,</text><text x="20" y="254" font-size="8.6">automated tests, QA report and documentation.</text>
-      <text x="20" y="261" font-size="7.8" class="secondary">bffab48</text>
+      <text x="20" y="265" font-size="7.8" class="secondary">bffab48</text>
       <rect class="px" style="animation-delay:240ms" x="272" y="208" width="6" height="6" fill="#64849E"/>
       </g>
 
@@ -69,7 +69,7 @@
       <text x="20" y="291" font-size="8.4" class="secondary">04</text>
       <text x="43" y="291" font-size="8.4" class="secondary">2024</text>
       <text x="20" y="305" font-size="8.6">Started building.</text>
-      <text x="20" y="339" font-size="7.8" class="secondary">434f056</text>
+      <text x="20" y="343" font-size="7.8" class="secondary">434f056</text>
       <rect class="px" style="animation-delay:360ms" x="272" y="286" width="6" height="6" fill="#64849E"/>
       </g>
 

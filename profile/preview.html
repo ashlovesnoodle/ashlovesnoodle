@@ -24,7 +24,8 @@
     .dark .window-body{background:#202938}
     .light{color-scheme:light}
     .dark{color-scheme:dark}
-    .workstation{display:grid;grid-template-columns:24.25fr 56.34fr 19.41fr;gap:4px;align-items:start}
+    .workstation{display:grid;grid-template-columns:1fr;gap:4px;align-items:start}
+    .monitor-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;align-items:start}
     .column{display:grid;gap:4px;align-content:start;min-width:0}
     .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:var(--section-gap) 0}
     .full{margin:var(--section-gap) 0}
@@ -34,7 +35,7 @@
     .section-label{margin:8px 0 2px;color:#68788C;font:7px "SFMono-Regular",Consolas,monospace;letter-spacing:.1em;text-align:center}
     .dark .section-label{color:#8999AC}
     .link-buttons{grid-template-columns:repeat(3,23%);justify-content:center;column-gap:4%;row-gap:6px}
-    @media(max-width:900px){:root{--section-gap:6px}body{padding:12px}.desktop{width:100%}.preview{margin-bottom:16px}.window-body{padding:6px}.workstation{grid-template-columns:1fr}.gallery{grid-template-columns:1fr;gap:6px}.buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}}
+    @media(max-width:700px){:root{--section-gap:6px}body{padding:12px}.desktop{width:100%}.preview{margin-bottom:16px}.window-body{padding:6px}.monitor-panels,.gallery{grid-template-columns:1fr;gap:6px}.buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}}
   </style>
 </head>
 <body>
@@ -48,22 +49,22 @@
     </div>
     <div class="window-body">
       <div class="workstation">
-        <div class="column left-column">
-          <img src="cards/profile-light.svg" width="100%" alt="ASH profile, role, location, and current project">
-          <a href="https://ashlovesmusic.vercel.app/"><img src="cards/music-light.svg" width="100%" alt="Ashlovesmusic album-art player panel"></a>
-          <img src="cards/about-light.svg" width="100%" alt="Recent commits in a track-list layout">
+        <div class="full"><img src="cards/header-light.svg" width="100%" alt="ASH contribution visualization and profile identity"></div>
+        <div class="monitor-panels">
+          <div class="column left-column">
+            <img src="cards/profile-light.svg" width="100%" alt="ASH profile, role, location, and current project">
+            <a href="https://ashlovesmusic.vercel.app/"><img src="cards/music-light.svg" width="100%" alt="Ashlovesmusic album-art player panel"></a>
+            <img src="cards/languages-light.svg" width="100%" alt="Programming languages by repository size">
+            <img src="cards/streak-light.svg" width="100%" alt="Recent contribution activity and streaks">
+          </div>
+          <div class="column right-column">
+            <img src="cards/about-light.svg" width="100%" alt="Recent commits in a track-list layout">
+            <img src="cards/stats-light.svg" width="100%" alt="GitHub statistics monitor">
+            <img src="cards/files-light.svg" width="100%" alt="Project file manager and important links">
+          </div>
         </div>
-        <div class="column center-column">
-          <img src="cards/header-light.svg" width="100%" alt="ASH contribution visualization and profile identity">
-          <img src="cards/history-light.svg" width="100%" alt="Git log history in an editor-style panel">
-          <img src="cards/stack-light.svg" width="100%" alt="Verified tools and technologies">
-        </div>
-        <div class="column right-column">
-          <img src="cards/stats-light.svg" width="100%" alt="GitHub statistics monitor">
-          <img src="cards/languages-light.svg" width="100%" alt="Programming languages by repository size">
-          <img src="cards/streak-light.svg" width="100%" alt="Recent contribution activity and streaks">
-          <img src="cards/files-light.svg" width="100%" alt="Project file manager and important links">
-        </div>
+        <div class="full"><img src="cards/history-light.svg" width="100%" alt="Git log history in an editor-style panel"></div>
+        <div class="full"><img src="cards/stack-light.svg" width="100%" alt="Verified tools and technologies"></div>
       </div>
       <div class="full"><img src="cards/projects-heading-light.svg" width="100%" alt="Projects"></div>
       <div class="gallery"><a href="https://ashlovesmusic.vercel.app/"><img src="cards/project-1-light.svg" width="100%" alt="Ashlovesmusic: My very own music player!"></a><a href="https://github.com/ashlovesnoodle/ASHFALL"><img src="cards/project-2-light.svg" width="100%" alt="ASHFALL: A gaming project focused on building an interactive gaming experience and its digital identity."></a><a href="https://sad-tau-six.vercel.app/"><img src="cards/project-3-light.svg" width="100%" alt="A90sKid: An interactive 3D experience recreating the nostalgia of growing up in the 1990s and 2000s, featuring a retro desktop environment, classic applications, Minecraft, Minesweeper, an MP3 player and Polaroid-inspired elements. Won CodeDay Lucknow first overall and Best in Show."></a><a href="https://github.com/theshantanujoshi/AquaInSAR-CONRAD-Challenge"><img src="cards/project-4-light.svg" width="100%" alt="AquaInSAR-CONRAD-Challenge: An engineering and research project featuring a structured data contract, comparison protocol, Python validation, automated tests, QA reporting and documentation."></a></div>
@@ -83,22 +84,22 @@
     </div>
     <div class="window-body">
       <div class="workstation">
-        <div class="column left-column">
-          <img src="cards/profile-dark.svg" width="100%" alt="ASH profile, role, location, and current project">
-          <a href="https://ashlovesmusic.vercel.app/"><img src="cards/music-dark.svg" width="100%" alt="Ashlovesmusic album-art player panel"></a>
-          <img src="cards/about-dark.svg" width="100%" alt="Recent commits in a track-list layout">
+        <div class="full"><img src="cards/header-dark.svg" width="100%" alt="ASH contribution visualization and profile identity"></div>
+        <div class="monitor-panels">
+          <div class="column left-column">
+            <img src="cards/profile-dark.svg" width="100%" alt="ASH profile, role, location, and current project">
+            <a href="https://ashlovesmusic.vercel.app/"><img src="cards/music-dark.svg" width="100%" alt="Ashlovesmusic album-art player panel"></a>
+            <img src="cards/languages-dark.svg" width="100%" alt="Programming languages by repository size">
+            <img src="cards/streak-dark.svg" width="100%" alt="Recent contribution activity and streaks">
+          </div>
+          <div class="column right-column">
+            <img src="cards/about-dark.svg" width="100%" alt="Recent commits in a track-list layout">
+            <img src="cards/stats-dark.svg" width="100%" alt="GitHub statistics monitor">
+            <img src="cards/files-dark.svg" width="100%" alt="Project file manager and important links">
+          </div>
         </div>
-        <div class="column center-column">
-          <img src="cards/header-dark.svg" width="100%" alt="ASH contribution visualization and profile identity">
-          <img src="cards/history-dark.svg" width="100%" alt="Git log history in an editor-style panel">
-          <img src="cards/stack-dark.svg" width="100%" alt="Verified tools and technologies">
-        </div>
-        <div class="column right-column">
-          <img src="cards/stats-dark.svg" width="100%" alt="GitHub statistics monitor">
-          <img src="cards/languages-dark.svg" width="100%" alt="Programming languages by repository size">
-          <img src="cards/streak-dark.svg" width="100%" alt="Recent contribution activity and streaks">
-          <img src="cards/files-dark.svg" width="100%" alt="Project file manager and important links">
-        </div>
+        <div class="full"><img src="cards/history-dark.svg" width="100%" alt="Git log history in an editor-style panel"></div>
+        <div class="full"><img src="cards/stack-dark.svg" width="100%" alt="Verified tools and technologies"></div>
       </div>
       <div class="full"><img src="cards/projects-heading-dark.svg" width="100%" alt="Projects"></div>
       <div class="gallery"><a href="https://ashlovesmusic.vercel.app/"><img src="cards/project-1-dark.svg" width="100%" alt="Ashlovesmusic: My very own music player!"></a><a href="https://github.com/ashlovesnoodle/ASHFALL"><img src="cards/project-2-dark.svg" width="100%" alt="ASHFALL: A gaming project focused on building an interactive gaming experience and its digital identity."></a><a href="https://sad-tau-six.vercel.app/"><img src="cards/project-3-dark.svg" width="100%" alt="A90sKid: An interactive 3D experience recreating the nostalgia of growing up in the 1990s and 2000s, featuring a retro desktop environment, classic applications, Minecraft, Minesweeper, an MP3 player and Polaroid-inspired elements. Won CodeDay Lucknow first overall and Best in Show."></a><a href="https://github.com/theshantanujoshi/AquaInSAR-CONRAD-Challenge"><img src="cards/project-4-dark.svg" width="100%" alt="AquaInSAR-CONRAD-Challenge: An engineering and research project featuring a structured data contract, comparison protocol, Python validation, automated tests, QA reporting and documentation."></a></div>
