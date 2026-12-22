@@ -35,7 +35,7 @@
   <rect x="289" y="7" width="4" height="4" fill="#91A9BF"/>
 
     <text x="14" y="52" font-size="9.6" class="secondary">SYSTEM / GITHUB METRICS</text>
-    <rect x="172" y="26" width="116" height="15" fill="#202938" stroke="#647487" stroke-width="1"/><text x="230" y="36" text-anchor="middle" font-size="7.8" class="secondary">LIVE / 2026-12-21</text>
+    <rect x="172" y="26" width="116" height="15" fill="#202938" stroke="#647487" stroke-width="1"/><text x="230" y="36" text-anchor="middle" font-size="7.8" class="secondary">LIVE / 2026-12-22</text>
     <line x1="18" y1="185" x2="282" y2="185" stroke="#647487" stroke-width="1"/>
 
       <text x="37" y="84" text-anchor="middle" font-size="9.6">42</text>
